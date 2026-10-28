@@ -1,0 +1,216 @@
+{
+  "nodes": [
+    {
+      "id": "lec01",
+      "type": "file",
+      "file": "Источники/Текст/Lec01.md",
+      "x": -700,
+      "y": -350,
+      "width": 430,
+      "height": 90
+    },
+    {
+      "id": "lec02",
+      "type": "file",
+      "file": "Источники/Текст/Lec02.md",
+      "x": -180,
+      "y": -350,
+      "width": 430,
+      "height": 90
+    },
+    {
+      "id": "lec03",
+      "type": "file",
+      "file": "Источники/Текст/Lec03.md",
+      "x": 340,
+      "y": -350,
+      "width": 430,
+      "height": 90
+    },
+    {
+      "id": "lec04",
+      "type": "file",
+      "file": "Источники/Текст/Lec04.md",
+      "x": -700,
+      "y": -90,
+      "width": 430,
+      "height": 90
+    },
+    {
+      "id": "lec05",
+      "type": "file",
+      "file": "Источники/Текст/Lec05.md",
+      "x": -180,
+      "y": -90,
+      "width": 430,
+      "height": 90
+    },
+    {
+      "id": "lec06",
+      "type": "file",
+      "file": "Источники/Текст/Lec06.md",
+      "x": 340,
+      "y": -90,
+      "width": 430,
+      "height": 90
+    },
+    {
+      "id": "lec07",
+      "type": "file",
+      "file": "Источники/Текст/Lec07.md",
+      "x": -700,
+      "y": 170,
+      "width": 430,
+      "height": 90
+    },
+    {
+      "id": "lec08",
+      "type": "file",
+      "file": "Источники/Текст/Lec08.md",
+      "x": -180,
+      "y": 170,
+      "width": 430,
+      "height": 90
+    },
+    {
+      "id": "lec09",
+      "type": "file",
+      "file": "Источники/Текст/Lec09.md",
+      "x": 340,
+      "y": 170,
+      "width": 430,
+      "height": 90
+    },
+    {
+      "id": "start",
+      "type": "file",
+      "file": "00 Старт.md",
+      "x": -700,
+      "y": -640,
+      "width": 430,
+      "height": 80
+    },
+    {
+      "id": "issues",
+      "type": "file",
+      "file": "ISSUES.md",
+      "x": 340,
+      "y": -640,
+      "width": 430,
+      "height": 80
+    },
+    {
+      "id": "gaps",
+      "type": "file",
+      "file": "Экзамен/Пробелы.md",
+      "x": -130,
+      "y": -640,
+      "width": 430,
+      "height": 80
+    },
+    {
+      "id": "manifest",
+      "type": "file",
+      "file": "Источники/MANIFEST.md",
+      "x": 810,
+      "y": -640,
+      "width": 430,
+      "height": 80
+    },
+    {
+      "id": "tpl",
+      "type": "text",
+      "text": "### Этап 1 готов\nЭтапы 2–3 отложены: вопросы к экзамену — во второй части архива.",
+      "x": -700,
+      "y": 470,
+      "width": 900,
+      "height": 120
+    }
+  ],
+  "edges": [
+    {
+      "id": "e01",
+      "fromNode": "lec01",
+      "toNode": "lec02",
+      "fromSide": "right",
+      "toSide": "left"
+    },
+    {
+      "id": "e02",
+      "fromNode": "lec02",
+      "toNode": "lec03",
+      "fromSide": "right",
+      "toSide": "left"
+    },
+    {
+      "id": "e03",
+      "fromNode": "lec03",
+      "toNode": "lec04",
+      "fromSide": "bottom",
+      "toSide": "top"
+    },
+    {
+      "id": "e04",
+      "fromNode": "lec04",
+      "toNode": "lec05",
+      "fromSide": "right",
+      "toSide": "left"
+    },
+    {
+      "id": "e05",
+      "fromNode": "lec05",
+      "toNode": "lec06",
+      "fromSide": "right",
+      "toSide": "left"
+    },
+    {
+      "id": "e06",
+      "fromNode": "lec06",
+      "toNode": "lec07",
+      "fromSide": "bottom",
+      "toSide": "top"
+    },
+    {
+      "id": "e07",
+      "fromNode": "lec07",
+      "toNode": "lec08",
+      "fromSide": "right",
+      "toSide": "left"
+    },
+    {
+      "id": "e08",
+      "fromNode": "lec08",
+      "toNode": "lec09",
+      "fromSide": "right",
+      "toSide": "left"
+    },
+    {
+      "id": "n0",
+      "fromNode": "start",
+      "toNode": "lec01",
+      "fromSide": "bottom",
+      "toSide": "top"
+    },
+    {
+      "id": "n1",
+      "fromNode": "gaps",
+      "toNode": "lec01",
+      "fromSide": "bottom",
+      "toSide": "top"
+    },
+    {
+      "id": "n2",
+      "fromNode": "issues",
+      "toNode": "lec01",
+      "fromSide": "bottom",
+      "toSide": "top"
+    },
+    {
+      "id": "n3",
+      "fromNode": "manifest",
+      "toNode": "lec01",
+      "fromSide": "bottom",
+      "toSide": "top"
+    }
+  ]
+}
