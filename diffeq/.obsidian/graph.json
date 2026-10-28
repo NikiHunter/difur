@@ -1,0 +1,79 @@
+{
+  "collapse-filter": false,
+  "search": "-path:Шаблоны",
+  "showTags": false,
+  "showAttachments": false,
+  "hideUnresolved": true,
+  "showOrphans": true,
+  "collapse-color-groups": false,
+  "colorGroups": [
+    {
+      "query": "path:Вопросы",
+      "color": {
+        "a": 1,
+        "rgb": 14692657
+      }
+    },
+    {
+      "query": "path:Задачи",
+      "color": {
+        "a": 1,
+        "rgb": 15764480
+      }
+    },
+    {
+      "query": "path:Экзамен OR file:\"00 Старт\" OR file:ISSUES",
+      "color": {
+        "a": 1,
+        "rgb": 10237621
+      }
+    },
+    {
+      "query": "path:Источники",
+      "color": {
+        "a": 1,
+        "rgb": 8818326
+      }
+    },
+    {
+      "query": "tag:#ode/first-order OR tag:#ode/symmetric-form OR tag:#ode/first-order-methods OR tag:#ode/peano",
+      "color": {
+        "a": 1,
+        "rgb": 1667522
+      }
+    },
+    {
+      "query": "tag:#ode/normal-systems OR tag:#ode/lipschitz OR tag:#ode/picard OR tag:#ode/uniqueness OR tag:#ode/extension",
+      "color": {
+        "a": 1,
+        "rgb": 3120708
+      }
+    },
+    {
+      "query": "tag:#ode/linear-n OR tag:#ode/linear-homogeneous OR tag:#ode/constant-coefficients OR tag:#ode/linear-inhomogeneous",
+      "color": {
+        "a": 1,
+        "rgb": 820633
+      }
+    },
+    {
+      "query": "tag:#ode/linear-systems OR tag:#ode/liouville",
+      "color": {
+        "a": 1,
+        "rgb": 6241732
+      }
+    }
+  ],
+  "collapse-display": false,
+  "showArrow": true,
+  "textFadeMultiplier": 0,
+  "nodeSizeMultiplier": 1,
+  "lineSizeMultiplier": 1,
+  "collapse-forces": true,
+  "centerStrength": 0.45,
+  "repelStrength": 12,
+  "linkStrength": 1,
+  "linkDistance": 220,
+  "scale": 1,
+  "close": true
+}
