@@ -1,0 +1,3381 @@
+{
+ "nodes": [
+  {
+   "id": "g_sources",
+   "type": "group",
+   "label": "Sources — slide-by-slide transcriptions",
+   "x": 0,
+   "y": 0,
+   "width": 2400,
+   "height": 262,
+   "color": "0"
+  },
+  {
+   "id": "lec01",
+   "type": "file",
+   "file": "en/Sources/Text/Lec01-en.md",
+   "x": 24,
+   "y": 70,
+   "width": 240,
+   "height": 60
+  },
+  {
+   "id": "lec02",
+   "type": "file",
+   "file": "en/Sources/Text/Lec02-en.md",
+   "x": 288,
+   "y": 70,
+   "width": 240,
+   "height": 60
+  },
+  {
+   "id": "lec03",
+   "type": "file",
+   "file": "en/Sources/Text/Lec03-en.md",
+   "x": 552,
+   "y": 70,
+   "width": 240,
+   "height": 60
+  },
+  {
+   "id": "lec04",
+   "type": "file",
+   "file": "en/Sources/Text/Lec04-en.md",
+   "x": 816,
+   "y": 70,
+   "width": 240,
+   "height": 60
+  },
+  {
+   "id": "lec05",
+   "type": "file",
+   "file": "en/Sources/Text/Lec05-en.md",
+   "x": 1080,
+   "y": 70,
+   "width": 240,
+   "height": 60
+  },
+  {
+   "id": "lec06",
+   "type": "file",
+   "file": "en/Sources/Text/Lec06-en.md",
+   "x": 1344,
+   "y": 70,
+   "width": 240,
+   "height": 60
+  },
+  {
+   "id": "lec07",
+   "type": "file",
+   "file": "en/Sources/Text/Lec07-en.md",
+   "x": 1608,
+   "y": 70,
+   "width": 240,
+   "height": 60
+  },
+  {
+   "id": "lec08",
+   "type": "file",
+   "file": "en/Sources/Text/Lec08-en.md",
+   "x": 1872,
+   "y": 70,
+   "width": 240,
+   "height": 60
+  },
+  {
+   "id": "lec09",
+   "type": "file",
+   "file": "en/Sources/Text/Lec09-en.md",
+   "x": 2136,
+   "y": 70,
+   "width": 240,
+   "height": 60
+  },
+  {
+   "id": "lec10",
+   "type": "file",
+   "file": "en/Sources/Text/Lec10-en.md",
+   "x": 24,
+   "y": 154,
+   "width": 240,
+   "height": 60
+  },
+  {
+   "id": "lec11a",
+   "type": "file",
+   "file": "en/Sources/Text/Lec11a-en.md",
+   "x": 288,
+   "y": 154,
+   "width": 240,
+   "height": 60
+  },
+  {
+   "id": "lec11b",
+   "type": "file",
+   "file": "en/Sources/Text/Lec11b-en.md",
+   "x": 552,
+   "y": 154,
+   "width": 240,
+   "height": 60
+  },
+  {
+   "id": "lec12",
+   "type": "file",
+   "file": "en/Sources/Text/Lec12-en.md",
+   "x": 816,
+   "y": 154,
+   "width": 240,
+   "height": 60
+  },
+  {
+   "id": "lec13",
+   "type": "file",
+   "file": "en/Sources/Text/Lec13-en.md",
+   "x": 1080,
+   "y": 154,
+   "width": 240,
+   "height": 60
+  },
+  {
+   "id": "lec14",
+   "type": "file",
+   "file": "en/Sources/Text/Lec14-en.md",
+   "x": 1344,
+   "y": 154,
+   "width": 240,
+   "height": 60
+  },
+  {
+   "id": "lec15",
+   "type": "file",
+   "file": "en/Sources/Text/Lec15-en.md",
+   "x": 1608,
+   "y": 154,
+   "width": 240,
+   "height": 60
+  },
+  {
+   "id": "lec16",
+   "type": "file",
+   "file": "en/Sources/Text/Lec16-en.md",
+   "x": 1872,
+   "y": 154,
+   "width": 240,
+   "height": 60
+  },
+  {
+   "id": "g_exam",
+   "type": "group",
+   "label": "Exam and navigation",
+   "x": 2496,
+   "y": 0,
+   "width": 1160,
+   "height": 262,
+   "color": "6"
+  },
+  {
+   "id": "x_0",
+   "type": "file",
+   "file": "en/00 Start.md",
+   "x": 2520,
+   "y": 70,
+   "width": 260,
+   "height": 60
+  },
+  {
+   "id": "x_1",
+   "type": "file",
+   "file": "en/Exam/Study plan.md",
+   "x": 2804,
+   "y": 70,
+   "width": 260,
+   "height": 60
+  },
+  {
+   "id": "x_2",
+   "type": "file",
+   "file": "en/Exam/Coverage.md",
+   "x": 3088,
+   "y": 70,
+   "width": 260,
+   "height": 60
+  },
+  {
+   "id": "x_3",
+   "type": "file",
+   "file": "en/Exam/Gaps.md",
+   "x": 3372,
+   "y": 70,
+   "width": 260,
+   "height": 60
+  },
+  {
+   "id": "x_4",
+   "type": "file",
+   "file": "en/Exam/Cheat sheet.md",
+   "x": 2520,
+   "y": 154,
+   "width": 260,
+   "height": 60
+  },
+  {
+   "id": "x_5",
+   "type": "file",
+   "file": "en/Exam/Checklist.md",
+   "x": 2804,
+   "y": 154,
+   "width": 260,
+   "height": 60
+  },
+  {
+   "id": "x_6",
+   "type": "file",
+   "file": "en/Issues register.md",
+   "x": 3088,
+   "y": 154,
+   "width": 260,
+   "height": 60
+  },
+  {
+   "id": "x_7",
+   "type": "file",
+   "file": "en/Sources/Source manifest.md",
+   "x": 3372,
+   "y": 154,
+   "width": 260,
+   "height": 60
+  },
+  {
+   "id": "g_ode_first-order",
+   "type": "group",
+   "label": "Chapter 1 — First-order ODEs: §1 Basic notions",
+   "x": 0,
+   "y": 406,
+   "width": 712,
+   "height": 846,
+   "color": "1"
+  },
+  {
+   "id": "n_cauchy-problem",
+   "type": "file",
+   "file": "en/Concepts/Cauchy problem.md",
+   "x": 24,
+   "y": 476,
+   "width": 320,
+   "height": 70
+  },
+  {
+   "id": "n_direction-field",
+   "type": "file",
+   "file": "en/Concepts/Direction field.md",
+   "x": 368,
+   "y": 476,
+   "width": 320,
+   "height": 70
+  },
+  {
+   "id": "n_ode-first-order-explicit",
+   "type": "file",
+   "file": "en/Concepts/First-order ODE solved for the derivative.md",
+   "x": 24,
+   "y": 570,
+   "width": 320,
+   "height": 70
+  },
+  {
+   "id": "n_general-solution",
+   "type": "file",
+   "file": "en/Concepts/General solution.md",
+   "x": 368,
+   "y": 570,
+   "width": 320,
+   "height": 70
+  },
+  {
+   "id": "n_integral-curve",
+   "type": "file",
+   "file": "en/Concepts/Integral curve.md",
+   "x": 24,
+   "y": 664,
+   "width": 320,
+   "height": 70
+  },
+  {
+   "id": "n_ode-definition",
+   "type": "file",
+   "file": "en/Concepts/Ordinary differential equation.md",
+   "x": 368,
+   "y": 664,
+   "width": 320,
+   "height": 70
+  },
+  {
+   "id": "n_singular-solution",
+   "type": "file",
+   "file": "en/Concepts/Singular solution.md",
+   "x": 24,
+   "y": 758,
+   "width": 320,
+   "height": 70
+  },
+  {
+   "id": "n_solution-on-interval",
+   "type": "file",
+   "file": "en/Concepts/Solution of an ODE on an interval.md",
+   "x": 368,
+   "y": 758,
+   "width": 320,
+   "height": 70
+  },
+  {
+   "id": "n_uniqueness-point",
+   "type": "file",
+   "file": "en/Concepts/Uniqueness point.md",
+   "x": 24,
+   "y": 852,
+   "width": 320,
+   "height": 70
+  },
+  {
+   "id": "n_direction-field-theorem",
+   "type": "file",
+   "file": "en/Concepts/Theorem on direction field elements and integral curves.md",
+   "x": 368,
+   "y": 852,
+   "width": 320,
+   "height": 70
+  },
+  {
+   "id": "n_uniqueness-theorem-first-order",
+   "type": "file",
+   "file": "en/Concepts/Uniqueness theorem for first-order ODEs.md",
+   "x": 24,
+   "y": 946,
+   "width": 320,
+   "height": 70
+  },
+  {
+   "id": "n_isocline-method",
+   "type": "file",
+   "file": "en/Concepts/Method of isoclines.md",
+   "x": 368,
+   "y": 946,
+   "width": 320,
+   "height": 70
+  },
+  {
+   "id": "n_example-cauchy-y-prime-2",
+   "type": "file",
+   "file": "en/Examples/Example — Cauchy problem for y′ = 2.md",
+   "x": 24,
+   "y": 1040,
+   "width": 320,
+   "height": 70
+  },
+  {
+   "id": "n_example-direction-field-x2-y2",
+   "type": "file",
+   "file": "en/Examples/Example — direction field of y′ = x²∕y².md",
+   "x": 368,
+   "y": 1040,
+   "width": 320,
+   "height": 70
+  },
+  {
+   "id": "n_example-nonuniqueness-sqrt",
+   "type": "file",
+   "file": "en/Examples/Example — non-uniqueness for y′ = 2√y.md",
+   "x": 24,
+   "y": 1134,
+   "width": 320,
+   "height": 70
+  },
+  {
+   "id": "g_ode_symmetric-form",
+   "type": "group",
+   "label": "Chapter 1 — First-order ODEs: §2 Symmetric form",
+   "x": 0,
+   "y": 1324,
+   "width": 712,
+   "height": 564,
+   "color": "1"
+  },
+  {
+   "id": "n_symmetric-form-cauchy",
+   "type": "file",
+   "file": "en/Concepts/Cauchy problem for an equation in symmetric form.md",
+   "x": 24,
+   "y": 1394,
+   "width": 320,
+   "height": 70
+  },
+  {
+   "id": "n_symmetric-form",
+   "type": "file",
+   "file": "en/Concepts/Equation in symmetric form.md",
+   "x": 368,
+   "y": 1394,
+   "width": 320,
+   "height": 70
+  },
+  {
+   "id": "n_general-integral",
+   "type": "file",
+   "file": "en/Concepts/General integral.md",
+   "x": 24,
+   "y": 1488,
+   "width": 320,
+   "height": 70
+  },
+  {
+   "id": "n_symmetric-form-integral",
+   "type": "file",
+   "file": "en/Concepts/Integral of an equation in symmetric form.md",
+   "x": 368,
+   "y": 1488,
+   "width": 320,
+   "height": 70
+  },
+  {
+   "id": "n_singular-point",
+   "type": "file",
+   "file": "en/Concepts/Singular point of an equation in symmetric form.md",
+   "x": 24,
+   "y": 1582,
+   "width": 320,
+   "height": 70
+  },
+  {
+   "id": "n_symmetric-form-uniqueness-point",
+   "type": "file",
+   "file": "en/Concepts/Uniqueness point of an equation in symmetric form.md",
+   "x": 368,
+   "y": 1582,
+   "width": 320,
+   "height": 70
+  },
+  {
+   "id": "n_symmetric-form-existence",
+   "type": "file",
+   "file": "en/Concepts/Existence theorem for equations in symmetric form.md",
+   "x": 24,
+   "y": 1676,
+   "width": 320,
+   "height": 70
+  },
+  {
+   "id": "n_symmetric-form-inverse",
+   "type": "file",
+   "file": "en/Concepts/Inverse function theorem for equations in symmetric form.md",
+   "x": 368,
+   "y": 1676,
+   "width": 320,
+   "height": 70
+  },
+  {
+   "id": "n_smooth-integral-theorem",
+   "type": "file",
+   "file": "en/Concepts/Smooth integral theorem.md",
+   "x": 24,
+   "y": 1770,
+   "width": 320,
+   "height": 70
+  },
+  {
+   "id": "n_symmetric-form-uniqueness",
+   "type": "file",
+   "file": "en/Concepts/Uniqueness theorem for equations in symmetric form.md",
+   "x": 368,
+   "y": 1770,
+   "width": 320,
+   "height": 70
+  },
+  {
+   "id": "g_ode_first-order-methods",
+   "type": "group",
+   "label": "Chapter 1 — First-order ODEs: §3 Integrable types",
+   "x": 0,
+   "y": 1960,
+   "width": 712,
+   "height": 752,
+   "color": "1"
+  },
+  {
+   "id": "n_separated-variables",
+   "type": "file",
+   "file": "en/Concepts/Equation with separated variables.md",
+   "x": 24,
+   "y": 2030,
+   "width": 320,
+   "height": 70
+  },
+  {
+   "id": "n_exact-equation",
+   "type": "file",
+   "file": "en/Concepts/Exact equation.md",
+   "x": 368,
+   "y": 2030,
+   "width": 320,
+   "height": 70
+  },
+  {
+   "id": "n_linear-first-order",
+   "type": "file",
+   "file": "en/Concepts/First-order linear equation.md",
+   "x": 24,
+   "y": 2124,
+   "width": 320,
+   "height": 70
+  },
+  {
+   "id": "n_integrating-factor",
+   "type": "file",
+   "file": "en/Concepts/Integrating factor.md",
+   "x": 368,
+   "y": 2124,
+   "width": 320,
+   "height": 70
+  },
+  {
+   "id": "n_separable-variables",
+   "type": "file",
+   "file": "en/Concepts/Separable equation.md",
+   "x": 24,
+   "y": 2218,
+   "width": 320,
+   "height": 70
+  },
+  {
+   "id": "n_exact-equation-criterion",
+   "type": "file",
+   "file": "en/Concepts/Criterion for an exact equation.md",
+   "x": 368,
+   "y": 2218,
+   "width": 320,
+   "height": 70
+  },
+  {
+   "id": "n_integrating-factor-theorem",
+   "type": "file",
+   "file": "en/Concepts/Theorem on existence of an integrating factor.md",
+   "x": 24,
+   "y": 2312,
+   "width": 320,
+   "height": 70
+  },
+  {
+   "id": "n_separated-variables-integral-theorem",
+   "type": "file",
+   "file": "en/Concepts/Theorem on the integral of a separated equation.md",
+   "x": 368,
+   "y": 2312,
+   "width": 320,
+   "height": 70
+  },
+  {
+   "id": "n_exact-equation-integral-theorem",
+   "type": "file",
+   "file": "en/Concepts/Theorem on the integral of an exact equation.md",
+   "x": 24,
+   "y": 2406,
+   "width": 320,
+   "height": 70
+  },
+  {
+   "id": "n_integrating-factor-method",
+   "type": "file",
+   "file": "en/Concepts/Integrating factor method.md",
+   "x": 368,
+   "y": 2406,
+   "width": 320,
+   "height": 70
+  },
+  {
+   "id": "n_separation-of-variables",
+   "type": "file",
+   "file": "en/Concepts/Separation of variables.md",
+   "x": 24,
+   "y": 2500,
+   "width": 320,
+   "height": 70
+  },
+  {
+   "id": "n_linear-first-order-method",
+   "type": "file",
+   "file": "en/Concepts/Solving a first-order linear equation.md",
+   "x": 368,
+   "y": 2500,
+   "width": 320,
+   "height": 70
+  },
+  {
+   "id": "n_exact-equation-method",
+   "type": "file",
+   "file": "en/Concepts/Solving an exact equation.md",
+   "x": 24,
+   "y": 2594,
+   "width": 320,
+   "height": 70
+  },
+  {
+   "id": "g_ode_peano",
+   "type": "group",
+   "label": "Chapter 1 — First-order ODEs: §4 Peano's theorem",
+   "x": 0,
+   "y": 2784,
+   "width": 712,
+   "height": 564,
+   "color": "1"
+  },
+  {
+   "id": "n_euler-polygon",
+   "type": "file",
+   "file": "en/Concepts/Euler polygon.md",
+   "x": 24,
+   "y": 2854,
+   "width": 320,
+   "height": 70
+  },
+  {
+   "id": "n_integral-equation-solution",
+   "type": "file",
+   "file": "en/Concepts/Solution of the integral equation.md",
+   "x": 368,
+   "y": 2854,
+   "width": 320,
+   "height": 70
+  },
+  {
+   "id": "n_uniform-boundedness-equicontinuity",
+   "type": "file",
+   "file": "en/Concepts/Uniform boundedness and equicontinuity.md",
+   "x": 24,
+   "y": 2948,
+   "width": 320,
+   "height": 70
+  },
+  {
+   "id": "n_arzela-ascoli",
+   "type": "file",
+   "file": "en/Concepts/Arzelà–Ascoli lemma.md",
+   "x": 368,
+   "y": 2948,
+   "width": 320,
+   "height": 70
+  },
+  {
+   "id": "n_euler-polygon-properties-lemma",
+   "type": "file",
+   "file": "en/Concepts/Lemma on properties of Euler polygons.md",
+   "x": 24,
+   "y": 3042,
+   "width": 320,
+   "height": 70
+  },
+  {
+   "id": "n_equivalent-integral-equation-lemma",
+   "type": "file",
+   "file": "en/Concepts/Lemma on the equivalent integral equation.md",
+   "x": 368,
+   "y": 3042,
+   "width": 320,
+   "height": 70
+  },
+  {
+   "id": "n_euler-polygon-inequality-lemma",
+   "type": "file",
+   "file": "en/Concepts/Lemma on the inequality for Euler polygons.md",
+   "x": 24,
+   "y": 3136,
+   "width": 320,
+   "height": 70
+  },
+  {
+   "id": "n_euler-polygons-equicontinuity-lemma",
+   "type": "file",
+   "file": "en/Concepts/Lemma on uniform boundedness and equicontinuity of Euler polygons.md",
+   "x": 368,
+   "y": 3136,
+   "width": 320,
+   "height": 70
+  },
+  {
+   "id": "n_peano-theorem",
+   "type": "file",
+   "file": "en/Concepts/Peano's theorem.md",
+   "x": 24,
+   "y": 3230,
+   "width": 320,
+   "height": 70
+  },
+  {
+   "id": "g_ode_normal-systems",
+   "type": "group",
+   "label": "Chapter 2 — Systems of ODEs: §1–2 Normal systems",
+   "x": 856,
+   "y": 406,
+   "width": 712,
+   "height": 564,
+   "color": "2"
+  },
+  {
+   "id": "n_normal-system-cauchy",
+   "type": "file",
+   "file": "en/Concepts/Cauchy problem for a normal system.md",
+   "x": 880,
+   "y": 476,
+   "width": 320,
+   "height": 70
+  },
+  {
+   "id": "n_vector-functions",
+   "type": "file",
+   "file": "en/Concepts/Continuity, differentiability and integrability of vector functions.md",
+   "x": 1224,
+   "y": 476,
+   "width": 320,
+   "height": 70
+  },
+  {
+   "id": "n_normal-system",
+   "type": "file",
+   "file": "en/Concepts/Normal system.md",
+   "x": 880,
+   "y": 570,
+   "width": 320,
+   "height": 70
+  },
+  {
+   "id": "n_ode-order-m",
+   "type": "file",
+   "file": "en/Concepts/ODE of order m.md",
+   "x": 1224,
+   "y": 570,
+   "width": 320,
+   "height": 70
+  },
+  {
+   "id": "n_normal-system-solution",
+   "type": "file",
+   "file": "en/Concepts/Solution of a normal system.md",
+   "x": 880,
+   "y": 664,
+   "width": 320,
+   "height": 70
+  },
+  {
+   "id": "n_normal-system-vector-form",
+   "type": "file",
+   "file": "en/Concepts/Vector form of a normal system.md",
+   "x": 1224,
+   "y": 664,
+   "width": 320,
+   "height": 70
+  },
+  {
+   "id": "n_order-m-to-system",
+   "type": "file",
+   "file": "en/Concepts/Reducing an ODE of order m to a normal system.md",
+   "x": 880,
+   "y": 758,
+   "width": 320,
+   "height": 70
+  },
+  {
+   "id": "n_matrix-norm",
+   "type": "file",
+   "file": "en/Concepts/Matrix norm.md",
+   "x": 1224,
+   "y": 758,
+   "width": 320,
+   "height": 70
+  },
+  {
+   "id": "n_normal-system-mechanics",
+   "type": "file",
+   "file": "en/Concepts/Mechanical interpretation of a normal system.md",
+   "x": 880,
+   "y": 852,
+   "width": 320,
+   "height": 70
+  },
+  {
+   "id": "n_vector-norms",
+   "type": "file",
+   "file": "en/Concepts/Vector norms.md",
+   "x": 1224,
+   "y": 852,
+   "width": 320,
+   "height": 70
+  },
+  {
+   "id": "g_ode_lipschitz",
+   "type": "group",
+   "label": "Chapter 2 — Systems of ODEs: §3 Lipschitz condition",
+   "x": 856,
+   "y": 1042,
+   "width": 712,
+   "height": 376,
+   "color": "2"
+  },
+  {
+   "id": "n_jacobian-matrix",
+   "type": "file",
+   "file": "en/Concepts/Jacobian matrix.md",
+   "x": 880,
+   "y": 1112,
+   "width": 320,
+   "height": 70
+  },
+  {
+   "id": "n_lipschitz-condition",
+   "type": "file",
+   "file": "en/Concepts/Lipschitz condition.md",
+   "x": 1224,
+   "y": 1112,
+   "width": 320,
+   "height": 70
+  },
+  {
+   "id": "n_local-lipschitz-condition",
+   "type": "file",
+   "file": "en/Concepts/Local Lipschitz condition.md",
+   "x": 880,
+   "y": 1206,
+   "width": 320,
+   "height": 70
+  },
+  {
+   "id": "n_local-lipschitz-criterion",
+   "type": "file",
+   "file": "en/Concepts/Criterion of local Lipschitz continuity.md",
+   "x": 1224,
+   "y": 1206,
+   "width": 320,
+   "height": 70
+  },
+  {
+   "id": "n_lipschitz-on-compacts",
+   "type": "file",
+   "file": "en/Concepts/Theorem on Lipschitz functions on compact sets.md",
+   "x": 880,
+   "y": 1300,
+   "width": 320,
+   "height": 70
+  },
+  {
+   "id": "g_ode_picard",
+   "type": "group",
+   "label": "Chapter 2 — Systems of ODEs: §4 Picard's theorem",
+   "x": 856,
+   "y": 1490,
+   "width": 712,
+   "height": 470,
+   "color": "2"
+  },
+  {
+   "id": "n_picard-iterations",
+   "type": "file",
+   "file": "en/Concepts/Picard iterates.md",
+   "x": 880,
+   "y": 1560,
+   "width": 320,
+   "height": 70
+  },
+  {
+   "id": "n_equivalent-integral-equations-systems",
+   "type": "file",
+   "file": "en/Concepts/Lemma on equivalent integral equations for systems.md",
+   "x": 1224,
+   "y": 1560,
+   "width": 320,
+   "height": 70
+  },
+  {
+   "id": "n_picard-iterations-properties",
+   "type": "file",
+   "file": "en/Concepts/Lemma on properties of Picard iterates.md",
+   "x": 880,
+   "y": 1654,
+   "width": 320,
+   "height": 70
+  },
+  {
+   "id": "n_picard-iterations-estimate",
+   "type": "file",
+   "file": "en/Concepts/Lemma on the estimate of Picard iterates.md",
+   "x": 1224,
+   "y": 1654,
+   "width": 320,
+   "height": 70
+  },
+  {
+   "id": "n_picard-limit-solves",
+   "type": "file",
+   "file": "en/Concepts/Lemma on the limit of Picard iterates.md",
+   "x": 880,
+   "y": 1748,
+   "width": 320,
+   "height": 70
+  },
+  {
+   "id": "n_picard-uniform-convergence",
+   "type": "file",
+   "file": "en/Concepts/Lemma on uniform convergence of Picard iterates.md",
+   "x": 1224,
+   "y": 1748,
+   "width": 320,
+   "height": 70
+  },
+  {
+   "id": "n_picard-theorem",
+   "type": "file",
+   "file": "en/Concepts/Picard's theorem.md",
+   "x": 880,
+   "y": 1842,
+   "width": 320,
+   "height": 70
+  },
+  {
+   "id": "g_ode_uniqueness",
+   "type": "group",
+   "label": "Chapter 2 — Systems of ODEs: §5 Uniqueness",
+   "x": 856,
+   "y": 2032,
+   "width": 712,
+   "height": 282,
+   "color": "2"
+  },
+  {
+   "id": "n_uniqueness-domain",
+   "type": "file",
+   "file": "en/Concepts/Uniqueness domain.md",
+   "x": 880,
+   "y": 2102,
+   "width": 320,
+   "height": 70
+  },
+  {
+   "id": "n_existence-uniqueness-theorem",
+   "type": "file",
+   "file": "en/Concepts/Existence and uniqueness theorem.md",
+   "x": 1224,
+   "y": 2102,
+   "width": 320,
+   "height": 70
+  },
+  {
+   "id": "n_gronwall-lemma",
+   "type": "file",
+   "file": "en/Concepts/Gronwall's lemma.md",
+   "x": 880,
+   "y": 2196,
+   "width": 320,
+   "height": 70
+  },
+  {
+   "id": "n_uniqueness-theorem",
+   "type": "file",
+   "file": "en/Concepts/Uniqueness theorem.md",
+   "x": 1224,
+   "y": 2196,
+   "width": 320,
+   "height": 70
+  },
+  {
+   "id": "g_ode_extension",
+   "type": "group",
+   "label": "Chapter 2 — Systems of ODEs: §6 Extension of solutions",
+   "x": 856,
+   "y": 2386,
+   "width": 712,
+   "height": 376,
+   "color": "2"
+  },
+  {
+   "id": "n_complete-solution",
+   "type": "file",
+   "file": "en/Concepts/Complete solution.md",
+   "x": 880,
+   "y": 2456,
+   "width": 320,
+   "height": 70
+  },
+  {
+   "id": "n_solution-extension",
+   "type": "file",
+   "file": "en/Concepts/Extension of a solution.md",
+   "x": 1224,
+   "y": 2456,
+   "width": 320,
+   "height": 70
+  },
+  {
+   "id": "n_extension-criterion",
+   "type": "file",
+   "file": "en/Concepts/Necessary and sufficient conditions for extending a solution.md",
+   "x": 880,
+   "y": 2550,
+   "width": 320,
+   "height": 70
+  },
+  {
+   "id": "n_complete-solution-compact",
+   "type": "file",
+   "file": "en/Concepts/Theorem on a complete solution and a compact set.md",
+   "x": 1224,
+   "y": 2550,
+   "width": 320,
+   "height": 70
+  },
+  {
+   "id": "n_complete-solution-existence",
+   "type": "file",
+   "file": "en/Concepts/Theorem on existence of a complete solution.md",
+   "x": 880,
+   "y": 2644,
+   "width": 320,
+   "height": 70
+  },
+  {
+   "id": "g_ode_linear-n",
+   "type": "group",
+   "label": "Chapter 3 — Linear ODEs of order n: §1 LDE-n",
+   "x": 1712,
+   "y": 406,
+   "width": 712,
+   "height": 282,
+   "color": "3"
+  },
+  {
+   "id": "n_linear-ode-n-cauchy",
+   "type": "file",
+   "file": "en/Concepts/Cauchy problem for an LDE-n.md",
+   "x": 1736,
+   "y": 476,
+   "width": 320,
+   "height": 70
+  },
+  {
+   "id": "n_linear-ode-n",
+   "type": "file",
+   "file": "en/Concepts/Linear ODE of order n.md",
+   "x": 2080,
+   "y": 476,
+   "width": 320,
+   "height": 70
+  },
+  {
+   "id": "n_linear-ode-n-existence-uniqueness",
+   "type": "file",
+   "file": "en/Concepts/Existence and uniqueness theorem for LDE-n.md",
+   "x": 1736,
+   "y": 570,
+   "width": 320,
+   "height": 70
+  },
+  {
+   "id": "n_example-linear-ode-3",
+   "type": "file",
+   "file": "en/Examples/Example — LDE-3.md",
+   "x": 2080,
+   "y": 570,
+   "width": 320,
+   "height": 70
+  },
+  {
+   "id": "g_ode_linear-homogeneous",
+   "type": "group",
+   "label": "Chapter 3 — Linear ODEs of order n: §2 HLDE-n",
+   "x": 1712,
+   "y": 760,
+   "width": 712,
+   "height": 470,
+   "color": "3"
+  },
+  {
+   "id": "n_fundamental-system",
+   "type": "file",
+   "file": "en/Concepts/Fundamental system of solutions.md",
+   "x": 1736,
+   "y": 830,
+   "width": 320,
+   "height": 70
+  },
+  {
+   "id": "n_homogeneous-linear-ode-n",
+   "type": "file",
+   "file": "en/Concepts/Homogeneous linear equation of order n.md",
+   "x": 2080,
+   "y": 830,
+   "width": 320,
+   "height": 70
+  },
+  {
+   "id": "n_linear-dependence-functions",
+   "type": "file",
+   "file": "en/Concepts/Linear dependence of functions.md",
+   "x": 1736,
+   "y": 924,
+   "width": 320,
+   "height": 70
+  },
+  {
+   "id": "n_wronskian",
+   "type": "file",
+   "file": "en/Concepts/Wronskian.md",
+   "x": 2080,
+   "y": 924,
+   "width": 320,
+   "height": 70
+  },
+  {
+   "id": "n_fundamental-system-existence",
+   "type": "file",
+   "file": "en/Concepts/Theorem on existence of a fundamental system.md",
+   "x": 1736,
+   "y": 1018,
+   "width": 320,
+   "height": 70
+  },
+  {
+   "id": "n_wronskian-theorem",
+   "type": "file",
+   "file": "en/Concepts/Theorem on properties of the Wronskian.md",
+   "x": 2080,
+   "y": 1018,
+   "width": 320,
+   "height": 70
+  },
+  {
+   "id": "n_homogeneous-general-solution",
+   "type": "file",
+   "file": "en/Concepts/Theorem on the general solution of an HLDE-n.md",
+   "x": 1736,
+   "y": 1112,
+   "width": 320,
+   "height": 70
+  },
+  {
+   "id": "n_operator-l-linearity",
+   "type": "file",
+   "file": "en/Concepts/Theorem on the linearity of the operator L.md",
+   "x": 2080,
+   "y": 1112,
+   "width": 320,
+   "height": 70
+  },
+  {
+   "id": "g_ode_constant-coefficients",
+   "type": "group",
+   "label": "Chapter 3 — Linear ODEs of order n: §3 Euler's method",
+   "x": 1712,
+   "y": 1302,
+   "width": 712,
+   "height": 470,
+   "color": "3"
+  },
+  {
+   "id": "n_characteristic-polynomial",
+   "type": "file",
+   "file": "en/Concepts/Characteristic polynomial.md",
+   "x": 1736,
+   "y": 1372,
+   "width": 320,
+   "height": 70
+  },
+  {
+   "id": "n_constant-coefficient-equation",
+   "type": "file",
+   "file": "en/Concepts/Homogeneous linear equation with constant coefficients.md",
+   "x": 2080,
+   "y": 1372,
+   "width": 320,
+   "height": 70
+  },
+  {
+   "id": "n_quasi-monomial",
+   "type": "file",
+   "file": "en/Concepts/Quasi-monomial.md",
+   "x": 1736,
+   "y": 1466,
+   "width": 320,
+   "height": 70
+  },
+  {
+   "id": "n_multiple-root-lemma",
+   "type": "file",
+   "file": "en/Concepts/Lemma on a multiple root of the characteristic polynomial.md",
+   "x": 2080,
+   "y": 1466,
+   "width": 320,
+   "height": 70
+  },
+  {
+   "id": "n_quasi-monomials-independence",
+   "type": "file",
+   "file": "en/Concepts/Lemma on linear independence of quasi-monomials.md",
+   "x": 1736,
+   "y": 1560,
+   "width": 320,
+   "height": 70
+  },
+  {
+   "id": "n_real-fundamental-system",
+   "type": "file",
+   "file": "en/Concepts/Real fundamental system of solutions.md",
+   "x": 2080,
+   "y": 1560,
+   "width": 320,
+   "height": 70
+  },
+  {
+   "id": "n_euler-method",
+   "type": "file",
+   "file": "en/Concepts/Euler's method.md",
+   "x": 1736,
+   "y": 1654,
+   "width": 320,
+   "height": 70
+  },
+  {
+   "id": "g_ode_linear-inhomogeneous",
+   "type": "group",
+   "label": "Chapter 3 — Linear ODEs of order n: §4 ILDE-n",
+   "x": 1712,
+   "y": 1844,
+   "width": 712,
+   "height": 376,
+   "color": "3"
+  },
+  {
+   "id": "n_inhomogeneous-linear-ode-n",
+   "type": "file",
+   "file": "en/Concepts/Inhomogeneous linear equation of order n.md",
+   "x": 1736,
+   "y": 1914,
+   "width": 320,
+   "height": 70
+  },
+  {
+   "id": "n_lagrange-theorem",
+   "type": "file",
+   "file": "en/Concepts/Theorem justifying Lagrange's method.md",
+   "x": 2080,
+   "y": 1914,
+   "width": 320,
+   "height": 70
+  },
+  {
+   "id": "n_inhomogeneous-general-solution",
+   "type": "file",
+   "file": "en/Concepts/Theorem on the general solution of an ILDE-n.md",
+   "x": 1736,
+   "y": 2008,
+   "width": 320,
+   "height": 70
+  },
+  {
+   "id": "n_lagrange-method",
+   "type": "file",
+   "file": "en/Concepts/Lagrange's method.md",
+   "x": 2080,
+   "y": 2008,
+   "width": 320,
+   "height": 70
+  },
+  {
+   "id": "n_example-lagrange-n2",
+   "type": "file",
+   "file": "en/Examples/Example — Lagrange's method for n = 2.md",
+   "x": 1736,
+   "y": 2102,
+   "width": 320,
+   "height": 70
+  },
+  {
+   "id": "g_ode_linear-systems",
+   "type": "group",
+   "label": "Chapter 4 — Linear systems: §1–4 Linear systems",
+   "x": 2568,
+   "y": 406,
+   "width": 712,
+   "height": 1034,
+   "color": "4"
+  },
+  {
+   "id": "n_system-wronskian",
+   "type": "file",
+   "file": "en/Concepts/Determinant of solutions of a homogeneous linear system.md",
+   "x": 2592,
+   "y": 476,
+   "width": 320,
+   "height": 70
+  },
+  {
+   "id": "n_fundamental-matrix",
+   "type": "file",
+   "file": "en/Concepts/Fundamental matrix.md",
+   "x": 2936,
+   "y": 476,
+   "width": 320,
+   "height": 70
+  },
+  {
+   "id": "n_homogeneous-linear-system",
+   "type": "file",
+   "file": "en/Concepts/Homogeneous linear system.md",
+   "x": 2592,
+   "y": 570,
+   "width": 320,
+   "height": 70
+  },
+  {
+   "id": "n_constant-matrix-system",
+   "type": "file",
+   "file": "en/Concepts/Homogeneous linear system with a constant matrix.md",
+   "x": 2936,
+   "y": 570,
+   "width": 320,
+   "height": 70
+  },
+  {
+   "id": "n_inhomogeneous-linear-system",
+   "type": "file",
+   "file": "en/Concepts/Inhomogeneous linear system.md",
+   "x": 2592,
+   "y": 664,
+   "width": 320,
+   "height": 70
+  },
+  {
+   "id": "n_linear-dependence-vector-functions",
+   "type": "file",
+   "file": "en/Concepts/Linear dependence of vector functions.md",
+   "x": 2936,
+   "y": 664,
+   "width": 320,
+   "height": 70
+  },
+  {
+   "id": "n_linear-system",
+   "type": "file",
+   "file": "en/Concepts/Linear system of ODEs.md",
+   "x": 2592,
+   "y": 758,
+   "width": 320,
+   "height": 70
+  },
+  {
+   "id": "n_linear-system-existence-uniqueness",
+   "type": "file",
+   "file": "en/Concepts/Existence and uniqueness theorem for linear systems.md",
+   "x": 2936,
+   "y": 758,
+   "width": 320,
+   "height": 70
+  },
+  {
+   "id": "n_fundamental-matrix-existence",
+   "type": "file",
+   "file": "en/Concepts/Theorem on existence of a fundamental matrix.md",
+   "x": 2592,
+   "y": 852,
+   "width": 320,
+   "height": 70
+  },
+  {
+   "id": "n_homogeneous-system-wronskian-theorem",
+   "type": "file",
+   "file": "en/Concepts/Theorem on properties of solutions of a homogeneous linear system.md",
+   "x": 2936,
+   "y": 852,
+   "width": 320,
+   "height": 70
+  },
+  {
+   "id": "n_fundamental-matrix-equation",
+   "type": "file",
+   "file": "en/Concepts/Theorem on properties of the fundamental matrix.md",
+   "x": 2592,
+   "y": 946,
+   "width": 320,
+   "height": 70
+  },
+  {
+   "id": "n_fundamental-matrix-general-form",
+   "type": "file",
+   "file": "en/Concepts/Theorem on the general form of a fundamental matrix.md",
+   "x": 2936,
+   "y": 946,
+   "width": 320,
+   "height": 70
+  },
+  {
+   "id": "n_homogeneous-system-general-solution",
+   "type": "file",
+   "file": "en/Concepts/Theorem on the general solution of a homogeneous linear system.md",
+   "x": 2592,
+   "y": 1040,
+   "width": 320,
+   "height": 70
+  },
+  {
+   "id": "n_inhomogeneous-system-general-solution",
+   "type": "file",
+   "file": "en/Concepts/Theorem on the general solution of an inhomogeneous linear system.md",
+   "x": 2936,
+   "y": 1040,
+   "width": 320,
+   "height": 70
+  },
+  {
+   "id": "n_homogeneous-system-solution-space",
+   "type": "file",
+   "file": "en/Concepts/Theorem on the solution set of a homogeneous linear system.md",
+   "x": 2592,
+   "y": 1134,
+   "width": 320,
+   "height": 70
+  },
+  {
+   "id": "n_euler-method-systems",
+   "type": "file",
+   "file": "en/Concepts/Euler's method for linear systems.md",
+   "x": 2936,
+   "y": 1134,
+   "width": 320,
+   "height": 70
+  },
+  {
+   "id": "n_lagrange-method-systems",
+   "type": "file",
+   "file": "en/Concepts/Lagrange's method for linear systems.md",
+   "x": 2592,
+   "y": 1228,
+   "width": 320,
+   "height": 70
+  },
+  {
+   "id": "n_example-lagrange-system-n1",
+   "type": "file",
+   "file": "en/Examples/Example — Lagrange's method for a system with n = 1.md",
+   "x": 2936,
+   "y": 1228,
+   "width": 320,
+   "height": 70
+  },
+  {
+   "id": "n_example-system-1221",
+   "type": "file",
+   "file": "en/Examples/Example — system with matrix ((1, 2), (2, 1)) and right-hand side (eᵗ, 0).md",
+   "x": 2592,
+   "y": 1322,
+   "width": 320,
+   "height": 70
+  },
+  {
+   "id": "g_ode_liouville",
+   "type": "group",
+   "label": "Chapter 4 — Linear systems: §5 Ostrogradsky–Liouville",
+   "x": 2568,
+   "y": 1512,
+   "width": 712,
+   "height": 282,
+   "color": "4"
+  },
+  {
+   "id": "n_matrix-trace",
+   "type": "file",
+   "file": "en/Concepts/Trace of a matrix.md",
+   "x": 2592,
+   "y": 1582,
+   "width": 320,
+   "height": 70
+  },
+  {
+   "id": "n_determinant-derivative-lemma",
+   "type": "file",
+   "file": "en/Concepts/Lemma on differentiating a determinant.md",
+   "x": 2936,
+   "y": 1582,
+   "width": 320,
+   "height": 70
+  },
+  {
+   "id": "n_liouville-formula",
+   "type": "file",
+   "file": "en/Concepts/Ostrogradsky–Liouville formula.md",
+   "x": 2592,
+   "y": 1676,
+   "width": 320,
+   "height": 70
+  }
+ ],
+ "edges": [
+  {
+   "id": "e_n_uniform-boundedness-equicontinuity__n_arzela-ascoli",
+   "fromNode": "n_uniform-boundedness-equicontinuity",
+   "fromSide": "right",
+   "toNode": "n_arzela-ascoli",
+   "toSide": "left",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_normal-system-solution__n_normal-system-cauchy",
+   "fromNode": "n_normal-system-solution",
+   "fromSide": "top",
+   "toNode": "n_normal-system-cauchy",
+   "toSide": "bottom",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_cauchy-problem__n_normal-system-cauchy",
+   "fromNode": "n_cauchy-problem",
+   "fromSide": "right",
+   "toNode": "n_normal-system-cauchy",
+   "toSide": "left",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_linear-ode-n__n_linear-ode-n-cauchy",
+   "fromNode": "n_linear-ode-n",
+   "fromSide": "left",
+   "toNode": "n_linear-ode-n-cauchy",
+   "toSide": "right",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_cauchy-problem__n_linear-ode-n-cauchy",
+   "fromNode": "n_cauchy-problem",
+   "fromSide": "right",
+   "toNode": "n_linear-ode-n-cauchy",
+   "toSide": "left",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_symmetric-form__n_symmetric-form-cauchy",
+   "fromNode": "n_symmetric-form",
+   "fromSide": "left",
+   "toNode": "n_symmetric-form-cauchy",
+   "toSide": "right",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_cauchy-problem__n_symmetric-form-cauchy",
+   "fromNode": "n_cauchy-problem",
+   "fromSide": "bottom",
+   "toNode": "n_symmetric-form-cauchy",
+   "toSide": "top",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_solution-on-interval__n_cauchy-problem",
+   "fromNode": "n_solution-on-interval",
+   "fromSide": "left",
+   "toNode": "n_cauchy-problem",
+   "toSide": "right",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_constant-coefficient-equation__n_characteristic-polynomial",
+   "fromNode": "n_constant-coefficient-equation",
+   "fromSide": "left",
+   "toNode": "n_characteristic-polynomial",
+   "toSide": "right",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_solution-extension__n_complete-solution",
+   "fromNode": "n_solution-extension",
+   "fromSide": "left",
+   "toNode": "n_complete-solution",
+   "toSide": "right",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_exact-equation__n_exact-equation-criterion",
+   "fromNode": "n_exact-equation",
+   "fromSide": "bottom",
+   "toNode": "n_exact-equation-criterion",
+   "toSide": "top",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_local-lipschitz-condition__n_local-lipschitz-criterion",
+   "fromNode": "n_local-lipschitz-condition",
+   "fromSide": "right",
+   "toNode": "n_local-lipschitz-criterion",
+   "toSide": "left",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_jacobian-matrix__n_local-lipschitz-criterion",
+   "fromNode": "n_jacobian-matrix",
+   "fromSide": "right",
+   "toNode": "n_local-lipschitz-criterion",
+   "toSide": "left",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_matrix-norm__n_local-lipschitz-criterion",
+   "fromNode": "n_matrix-norm",
+   "fromSide": "bottom",
+   "toNode": "n_local-lipschitz-criterion",
+   "toSide": "top",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_homogeneous-linear-system__n_system-wronskian",
+   "fromNode": "n_homogeneous-linear-system",
+   "fromSide": "top",
+   "toNode": "n_system-wronskian",
+   "toSide": "bottom",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_wronskian__n_system-wronskian",
+   "fromNode": "n_wronskian",
+   "fromSide": "right",
+   "toNode": "n_system-wronskian",
+   "toSide": "left",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_integral-curve__n_direction-field",
+   "fromNode": "n_integral-curve",
+   "fromSide": "right",
+   "toNode": "n_direction-field",
+   "toSide": "left",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_ode-first-order-explicit__n_symmetric-form",
+   "fromNode": "n_ode-first-order-explicit",
+   "fromSide": "right",
+   "toNode": "n_symmetric-form",
+   "toSide": "left",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_symmetric-form__n_separated-variables",
+   "fromNode": "n_symmetric-form",
+   "fromSide": "left",
+   "toNode": "n_separated-variables",
+   "toSide": "right",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_ode-first-order-explicit__n_euler-polygon",
+   "fromNode": "n_ode-first-order-explicit",
+   "fromSide": "bottom",
+   "toNode": "n_euler-polygon",
+   "toSide": "top",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_constant-matrix-system__n_euler-method-systems",
+   "fromNode": "n_constant-matrix-system",
+   "fromSide": "bottom",
+   "toNode": "n_euler-method-systems",
+   "toSide": "top",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_fundamental-matrix__n_euler-method-systems",
+   "fromNode": "n_fundamental-matrix",
+   "fromSide": "bottom",
+   "toNode": "n_euler-method-systems",
+   "toSide": "top",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_fundamental-matrix-general-form__n_euler-method-systems",
+   "fromNode": "n_fundamental-matrix-general-form",
+   "fromSide": "bottom",
+   "toNode": "n_euler-method-systems",
+   "toSide": "top",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_homogeneous-system-wronskian-theorem__n_euler-method-systems",
+   "fromNode": "n_homogeneous-system-wronskian-theorem",
+   "fromSide": "bottom",
+   "toNode": "n_euler-method-systems",
+   "toSide": "top",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_constant-coefficient-equation__n_euler-method",
+   "fromNode": "n_constant-coefficient-equation",
+   "fromSide": "left",
+   "toNode": "n_euler-method",
+   "toSide": "right",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_characteristic-polynomial__n_euler-method",
+   "fromNode": "n_characteristic-polynomial",
+   "fromSide": "bottom",
+   "toNode": "n_euler-method",
+   "toSide": "top",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_multiple-root-lemma__n_euler-method",
+   "fromNode": "n_multiple-root-lemma",
+   "fromSide": "left",
+   "toNode": "n_euler-method",
+   "toSide": "right",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_quasi-monomials-independence__n_euler-method",
+   "fromNode": "n_quasi-monomials-independence",
+   "fromSide": "bottom",
+   "toNode": "n_euler-method",
+   "toSide": "top",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_real-fundamental-system__n_euler-method",
+   "fromNode": "n_real-fundamental-system",
+   "fromSide": "left",
+   "toNode": "n_euler-method",
+   "toSide": "right",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_homogeneous-general-solution__n_euler-method",
+   "fromNode": "n_homogeneous-general-solution",
+   "fromSide": "bottom",
+   "toNode": "n_euler-method",
+   "toSide": "top",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_symmetric-form__n_exact-equation",
+   "fromNode": "n_symmetric-form",
+   "fromSide": "bottom",
+   "toNode": "n_exact-equation",
+   "toSide": "top",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_linear-ode-n-cauchy__n_linear-ode-n-existence-uniqueness",
+   "fromNode": "n_linear-ode-n-cauchy",
+   "fromSide": "bottom",
+   "toNode": "n_linear-ode-n-existence-uniqueness",
+   "toSide": "top",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_order-m-to-system__n_linear-ode-n-existence-uniqueness",
+   "fromNode": "n_order-m-to-system",
+   "fromSide": "right",
+   "toNode": "n_linear-ode-n-existence-uniqueness",
+   "toSide": "left",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_picard-theorem__n_linear-ode-n-existence-uniqueness",
+   "fromNode": "n_picard-theorem",
+   "fromSide": "right",
+   "toNode": "n_linear-ode-n-existence-uniqueness",
+   "toSide": "left",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_existence-uniqueness-theorem__n_linear-ode-n-existence-uniqueness",
+   "fromNode": "n_existence-uniqueness-theorem",
+   "fromSide": "right",
+   "toNode": "n_linear-ode-n-existence-uniqueness",
+   "toSide": "left",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_linear-system__n_linear-system-existence-uniqueness",
+   "fromNode": "n_linear-system",
+   "fromSide": "right",
+   "toNode": "n_linear-system-existence-uniqueness",
+   "toSide": "left",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_uniqueness-domain__n_linear-system-existence-uniqueness",
+   "fromNode": "n_uniqueness-domain",
+   "fromSide": "right",
+   "toNode": "n_linear-system-existence-uniqueness",
+   "toSide": "left",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_complete-solution__n_linear-system-existence-uniqueness",
+   "fromNode": "n_complete-solution",
+   "fromSide": "right",
+   "toNode": "n_linear-system-existence-uniqueness",
+   "toSide": "left",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_picard-theorem__n_existence-uniqueness-theorem",
+   "fromNode": "n_picard-theorem",
+   "fromSide": "right",
+   "toNode": "n_existence-uniqueness-theorem",
+   "toSide": "left",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_uniqueness-theorem__n_existence-uniqueness-theorem",
+   "fromNode": "n_uniqueness-theorem",
+   "fromSide": "top",
+   "toNode": "n_existence-uniqueness-theorem",
+   "toSide": "bottom",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_local-lipschitz-criterion__n_existence-uniqueness-theorem",
+   "fromNode": "n_local-lipschitz-criterion",
+   "fromSide": "bottom",
+   "toNode": "n_existence-uniqueness-theorem",
+   "toSide": "top",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_symmetric-form-cauchy__n_symmetric-form-existence",
+   "fromNode": "n_symmetric-form-cauchy",
+   "fromSide": "bottom",
+   "toNode": "n_symmetric-form-existence",
+   "toSide": "top",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_singular-point__n_symmetric-form-existence",
+   "fromNode": "n_singular-point",
+   "fromSide": "bottom",
+   "toNode": "n_symmetric-form-existence",
+   "toSide": "top",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_peano-theorem__n_symmetric-form-existence",
+   "fromNode": "n_peano-theorem",
+   "fromSide": "top",
+   "toNode": "n_symmetric-form-existence",
+   "toSide": "bottom",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_normal-system-solution__n_solution-extension",
+   "fromNode": "n_normal-system-solution",
+   "fromSide": "right",
+   "toNode": "n_solution-extension",
+   "toSide": "left",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_ode-definition__n_ode-first-order-explicit",
+   "fromNode": "n_ode-definition",
+   "fromSide": "left",
+   "toNode": "n_ode-first-order-explicit",
+   "toSide": "right",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_ode-first-order-explicit__n_linear-first-order",
+   "fromNode": "n_ode-first-order-explicit",
+   "fromSide": "bottom",
+   "toNode": "n_linear-first-order",
+   "toSide": "top",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_cauchy-problem__n_linear-first-order",
+   "fromNode": "n_cauchy-problem",
+   "fromSide": "bottom",
+   "toNode": "n_linear-first-order",
+   "toSide": "top",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_linear-dependence-vector-functions__n_fundamental-matrix",
+   "fromNode": "n_linear-dependence-vector-functions",
+   "fromSide": "top",
+   "toNode": "n_fundamental-matrix",
+   "toSide": "bottom",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_homogeneous-linear-system__n_fundamental-matrix",
+   "fromNode": "n_homogeneous-linear-system",
+   "fromSide": "right",
+   "toNode": "n_fundamental-matrix",
+   "toSide": "left",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_linear-dependence-functions__n_fundamental-system",
+   "fromNode": "n_linear-dependence-functions",
+   "fromSide": "top",
+   "toNode": "n_fundamental-system",
+   "toSide": "bottom",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_homogeneous-linear-ode-n__n_fundamental-system",
+   "fromNode": "n_homogeneous-linear-ode-n",
+   "fromSide": "left",
+   "toNode": "n_fundamental-system",
+   "toSide": "right",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_symmetric-form-integral__n_general-integral",
+   "fromNode": "n_symmetric-form-integral",
+   "fromSide": "left",
+   "toNode": "n_general-integral",
+   "toSide": "right",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_cauchy-problem__n_general-solution",
+   "fromNode": "n_cauchy-problem",
+   "fromSide": "right",
+   "toNode": "n_general-solution",
+   "toSide": "left",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_linear-ode-n__n_homogeneous-linear-ode-n",
+   "fromNode": "n_linear-ode-n",
+   "fromSide": "bottom",
+   "toNode": "n_homogeneous-linear-ode-n",
+   "toSide": "top",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_homogeneous-linear-ode-n__n_constant-coefficient-equation",
+   "fromNode": "n_homogeneous-linear-ode-n",
+   "fromSide": "bottom",
+   "toNode": "n_constant-coefficient-equation",
+   "toSide": "top",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_homogeneous-linear-system__n_constant-matrix-system",
+   "fromNode": "n_homogeneous-linear-system",
+   "fromSide": "right",
+   "toNode": "n_constant-matrix-system",
+   "toSide": "left",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_linear-system__n_homogeneous-linear-system",
+   "fromNode": "n_linear-system",
+   "fromSide": "top",
+   "toNode": "n_homogeneous-linear-system",
+   "toSide": "bottom",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_linear-ode-n__n_inhomogeneous-linear-ode-n",
+   "fromNode": "n_linear-ode-n",
+   "fromSide": "left",
+   "toNode": "n_inhomogeneous-linear-ode-n",
+   "toSide": "right",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_homogeneous-linear-ode-n__n_inhomogeneous-linear-ode-n",
+   "fromNode": "n_homogeneous-linear-ode-n",
+   "fromSide": "left",
+   "toNode": "n_inhomogeneous-linear-ode-n",
+   "toSide": "right",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_linear-system__n_inhomogeneous-linear-system",
+   "fromNode": "n_linear-system",
+   "fromSide": "top",
+   "toNode": "n_inhomogeneous-linear-system",
+   "toSide": "bottom",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_homogeneous-linear-system__n_inhomogeneous-linear-system",
+   "fromNode": "n_homogeneous-linear-system",
+   "fromSide": "bottom",
+   "toNode": "n_inhomogeneous-linear-system",
+   "toSide": "top",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_solution-on-interval__n_integral-curve",
+   "fromNode": "n_solution-on-interval",
+   "fromSide": "left",
+   "toNode": "n_integral-curve",
+   "toSide": "right",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_symmetric-form__n_symmetric-form-integral",
+   "fromNode": "n_symmetric-form",
+   "fromSide": "bottom",
+   "toNode": "n_symmetric-form-integral",
+   "toSide": "top",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_integrating-factor-theorem__n_integrating-factor-method",
+   "fromNode": "n_integrating-factor-theorem",
+   "fromSide": "right",
+   "toNode": "n_integrating-factor-method",
+   "toSide": "left",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_symmetric-form__n_integrating-factor-method",
+   "fromNode": "n_symmetric-form",
+   "fromSide": "bottom",
+   "toNode": "n_integrating-factor-method",
+   "toSide": "top",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_exact-equation-method__n_integrating-factor-method",
+   "fromNode": "n_exact-equation-method",
+   "fromSide": "right",
+   "toNode": "n_integrating-factor-method",
+   "toSide": "left",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_exact-equation__n_integrating-factor",
+   "fromNode": "n_exact-equation",
+   "fromSide": "bottom",
+   "toNode": "n_integrating-factor",
+   "toSide": "top",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_symmetric-form-cauchy__n_symmetric-form-inverse",
+   "fromNode": "n_symmetric-form-cauchy",
+   "fromSide": "right",
+   "toNode": "n_symmetric-form-inverse",
+   "toSide": "left",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_inhomogeneous-linear-system__n_lagrange-method-systems",
+   "fromNode": "n_inhomogeneous-linear-system",
+   "fromSide": "bottom",
+   "toNode": "n_lagrange-method-systems",
+   "toSide": "top",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_fundamental-matrix-equation__n_lagrange-method-systems",
+   "fromNode": "n_fundamental-matrix-equation",
+   "fromSide": "bottom",
+   "toNode": "n_lagrange-method-systems",
+   "toSide": "top",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_homogeneous-system-wronskian-theorem__n_lagrange-method-systems",
+   "fromNode": "n_homogeneous-system-wronskian-theorem",
+   "fromSide": "left",
+   "toNode": "n_lagrange-method-systems",
+   "toSide": "right",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_inhomogeneous-system-general-solution__n_lagrange-method-systems",
+   "fromNode": "n_inhomogeneous-system-general-solution",
+   "fromSide": "left",
+   "toNode": "n_lagrange-method-systems",
+   "toSide": "right",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_inhomogeneous-linear-ode-n__n_lagrange-method",
+   "fromNode": "n_inhomogeneous-linear-ode-n",
+   "fromSide": "right",
+   "toNode": "n_lagrange-method",
+   "toSide": "left",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_lagrange-theorem__n_lagrange-method",
+   "fromNode": "n_lagrange-theorem",
+   "fromSide": "bottom",
+   "toNode": "n_lagrange-method",
+   "toSide": "top",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_inhomogeneous-general-solution__n_lagrange-method",
+   "fromNode": "n_inhomogeneous-general-solution",
+   "fromSide": "right",
+   "toNode": "n_lagrange-method",
+   "toSide": "left",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_wronskian__n_lagrange-method",
+   "fromNode": "n_wronskian",
+   "fromSide": "bottom",
+   "toNode": "n_lagrange-method",
+   "toSide": "top",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_characteristic-polynomial__n_multiple-root-lemma",
+   "fromNode": "n_characteristic-polynomial",
+   "fromSide": "right",
+   "toNode": "n_multiple-root-lemma",
+   "toSide": "left",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_normal-system-cauchy__n_equivalent-integral-equations-systems",
+   "fromNode": "n_normal-system-cauchy",
+   "fromSide": "right",
+   "toNode": "n_equivalent-integral-equations-systems",
+   "toSide": "left",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_equivalent-integral-equation-lemma__n_equivalent-integral-equations-systems",
+   "fromNode": "n_equivalent-integral-equation-lemma",
+   "fromSide": "right",
+   "toNode": "n_equivalent-integral-equations-systems",
+   "toSide": "left",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_vector-functions__n_equivalent-integral-equations-systems",
+   "fromNode": "n_vector-functions",
+   "fromSide": "bottom",
+   "toNode": "n_equivalent-integral-equations-systems",
+   "toSide": "top",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_quasi-monomial__n_quasi-monomials-independence",
+   "fromNode": "n_quasi-monomial",
+   "fromSide": "bottom",
+   "toNode": "n_quasi-monomials-independence",
+   "toSide": "top",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_linear-dependence-functions__n_quasi-monomials-independence",
+   "fromNode": "n_linear-dependence-functions",
+   "fromSide": "bottom",
+   "toNode": "n_quasi-monomials-independence",
+   "toSide": "top",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_euler-polygon__n_euler-polygon-properties-lemma",
+   "fromNode": "n_euler-polygon",
+   "fromSide": "bottom",
+   "toNode": "n_euler-polygon-properties-lemma",
+   "toSide": "top",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_picard-iterations__n_picard-iterations-properties",
+   "fromNode": "n_picard-iterations",
+   "fromSide": "bottom",
+   "toNode": "n_picard-iterations-properties",
+   "toSide": "top",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_integral-equation-solution__n_equivalent-integral-equation-lemma",
+   "fromNode": "n_integral-equation-solution",
+   "fromSide": "bottom",
+   "toNode": "n_equivalent-integral-equation-lemma",
+   "toSide": "top",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_cauchy-problem__n_equivalent-integral-equation-lemma",
+   "fromNode": "n_cauchy-problem",
+   "fromSide": "right",
+   "toNode": "n_equivalent-integral-equation-lemma",
+   "toSide": "left",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_picard-iterations-properties__n_picard-iterations-estimate",
+   "fromNode": "n_picard-iterations-properties",
+   "fromSide": "right",
+   "toNode": "n_picard-iterations-estimate",
+   "toSide": "left",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_lipschitz-on-compacts__n_picard-iterations-estimate",
+   "fromNode": "n_lipschitz-on-compacts",
+   "fromSide": "right",
+   "toNode": "n_picard-iterations-estimate",
+   "toSide": "left",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_euler-polygon__n_euler-polygon-inequality-lemma",
+   "fromNode": "n_euler-polygon",
+   "fromSide": "bottom",
+   "toNode": "n_euler-polygon-inequality-lemma",
+   "toSide": "top",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_euler-polygon-properties-lemma__n_euler-polygon-inequality-lemma",
+   "fromNode": "n_euler-polygon-properties-lemma",
+   "fromSide": "bottom",
+   "toNode": "n_euler-polygon-inequality-lemma",
+   "toSide": "top",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_picard-uniform-convergence__n_picard-limit-solves",
+   "fromNode": "n_picard-uniform-convergence",
+   "fromSide": "left",
+   "toNode": "n_picard-limit-solves",
+   "toSide": "right",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_picard-iterations-properties__n_picard-limit-solves",
+   "fromNode": "n_picard-iterations-properties",
+   "fromSide": "bottom",
+   "toNode": "n_picard-limit-solves",
+   "toSide": "top",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_lipschitz-on-compacts__n_picard-limit-solves",
+   "fromNode": "n_lipschitz-on-compacts",
+   "fromSide": "bottom",
+   "toNode": "n_picard-limit-solves",
+   "toSide": "top",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_uniform-boundedness-equicontinuity__n_euler-polygons-equicontinuity-lemma",
+   "fromNode": "n_uniform-boundedness-equicontinuity",
+   "fromSide": "right",
+   "toNode": "n_euler-polygons-equicontinuity-lemma",
+   "toSide": "left",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_euler-polygon-properties-lemma__n_euler-polygons-equicontinuity-lemma",
+   "fromNode": "n_euler-polygon-properties-lemma",
+   "fromSide": "right",
+   "toNode": "n_euler-polygons-equicontinuity-lemma",
+   "toSide": "left",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_euler-polygon-inequality-lemma__n_euler-polygons-equicontinuity-lemma",
+   "fromNode": "n_euler-polygon-inequality-lemma",
+   "fromSide": "right",
+   "toNode": "n_euler-polygons-equicontinuity-lemma",
+   "toSide": "left",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_picard-iterations-estimate__n_picard-uniform-convergence",
+   "fromNode": "n_picard-iterations-estimate",
+   "fromSide": "bottom",
+   "toNode": "n_picard-uniform-convergence",
+   "toSide": "top",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_ode-order-m__n_linear-ode-n",
+   "fromNode": "n_ode-order-m",
+   "fromSide": "right",
+   "toNode": "n_linear-ode-n",
+   "toSide": "left",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_linear-dependence-functions__n_linear-dependence-vector-functions",
+   "fromNode": "n_linear-dependence-functions",
+   "fromSide": "right",
+   "toNode": "n_linear-dependence-vector-functions",
+   "toSide": "left",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_normal-system__n_linear-system",
+   "fromNode": "n_normal-system",
+   "fromSide": "right",
+   "toNode": "n_linear-system",
+   "toSide": "left",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_normal-system-vector-form__n_linear-system",
+   "fromNode": "n_normal-system-vector-form",
+   "fromSide": "right",
+   "toNode": "n_linear-system",
+   "toSide": "left",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_vector-norms__n_lipschitz-condition",
+   "fromNode": "n_vector-norms",
+   "fromSide": "bottom",
+   "toNode": "n_lipschitz-condition",
+   "toSide": "top",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_lipschitz-condition__n_local-lipschitz-condition",
+   "fromNode": "n_lipschitz-condition",
+   "fromSide": "left",
+   "toNode": "n_local-lipschitz-condition",
+   "toSide": "right",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_vector-norms__n_matrix-norm",
+   "fromNode": "n_vector-norms",
+   "fromSide": "top",
+   "toNode": "n_matrix-norm",
+   "toSide": "bottom",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_normal-system__n_normal-system-mechanics",
+   "fromNode": "n_normal-system",
+   "fromSide": "bottom",
+   "toNode": "n_normal-system-mechanics",
+   "toSide": "top",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_direction-field__n_isocline-method",
+   "fromNode": "n_direction-field",
+   "fromSide": "bottom",
+   "toNode": "n_isocline-method",
+   "toSide": "top",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_ode-first-order-explicit__n_isocline-method",
+   "fromNode": "n_ode-first-order-explicit",
+   "fromSide": "right",
+   "toNode": "n_isocline-method",
+   "toSide": "left",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_solution-extension__n_extension-criterion",
+   "fromNode": "n_solution-extension",
+   "fromSide": "left",
+   "toNode": "n_extension-criterion",
+   "toSide": "right",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_picard-theorem__n_extension-criterion",
+   "fromNode": "n_picard-theorem",
+   "fromSide": "bottom",
+   "toNode": "n_extension-criterion",
+   "toSide": "top",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_equivalent-integral-equations-systems__n_extension-criterion",
+   "fromNode": "n_equivalent-integral-equations-systems",
+   "fromSide": "left",
+   "toNode": "n_extension-criterion",
+   "toSide": "right",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_ode-first-order-explicit__n_normal-system",
+   "fromNode": "n_ode-first-order-explicit",
+   "fromSide": "right",
+   "toNode": "n_normal-system",
+   "toSide": "left",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_ode-definition__n_ode-order-m",
+   "fromNode": "n_ode-definition",
+   "fromSide": "right",
+   "toNode": "n_ode-order-m",
+   "toSide": "left",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_matrix-trace__n_liouville-formula",
+   "fromNode": "n_matrix-trace",
+   "fromSide": "bottom",
+   "toNode": "n_liouville-formula",
+   "toSide": "top",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_determinant-derivative-lemma__n_liouville-formula",
+   "fromNode": "n_determinant-derivative-lemma",
+   "fromSide": "left",
+   "toNode": "n_liouville-formula",
+   "toSide": "right",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_system-wronskian__n_liouville-formula",
+   "fromNode": "n_system-wronskian",
+   "fromSide": "bottom",
+   "toNode": "n_liouville-formula",
+   "toSide": "top",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_wronskian__n_liouville-formula",
+   "fromNode": "n_wronskian",
+   "fromSide": "right",
+   "toNode": "n_liouville-formula",
+   "toSide": "left",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_linear-ode-n-existence-uniqueness__n_liouville-formula",
+   "fromNode": "n_linear-ode-n-existence-uniqueness",
+   "fromSide": "right",
+   "toNode": "n_liouville-formula",
+   "toSide": "left",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_cauchy-problem__n_peano-theorem",
+   "fromNode": "n_cauchy-problem",
+   "fromSide": "bottom",
+   "toNode": "n_peano-theorem",
+   "toSide": "top",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_equivalent-integral-equation-lemma__n_peano-theorem",
+   "fromNode": "n_equivalent-integral-equation-lemma",
+   "fromSide": "left",
+   "toNode": "n_peano-theorem",
+   "toSide": "right",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_euler-polygon__n_peano-theorem",
+   "fromNode": "n_euler-polygon",
+   "fromSide": "bottom",
+   "toNode": "n_peano-theorem",
+   "toSide": "top",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_euler-polygon-properties-lemma__n_peano-theorem",
+   "fromNode": "n_euler-polygon-properties-lemma",
+   "fromSide": "bottom",
+   "toNode": "n_peano-theorem",
+   "toSide": "top",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_euler-polygon-inequality-lemma__n_peano-theorem",
+   "fromNode": "n_euler-polygon-inequality-lemma",
+   "fromSide": "bottom",
+   "toNode": "n_peano-theorem",
+   "toSide": "top",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_arzela-ascoli__n_peano-theorem",
+   "fromNode": "n_arzela-ascoli",
+   "fromSide": "left",
+   "toNode": "n_peano-theorem",
+   "toSide": "right",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_euler-polygons-equicontinuity-lemma__n_peano-theorem",
+   "fromNode": "n_euler-polygons-equicontinuity-lemma",
+   "fromSide": "left",
+   "toNode": "n_peano-theorem",
+   "toSide": "right",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_equivalent-integral-equations-systems__n_picard-iterations",
+   "fromNode": "n_equivalent-integral-equations-systems",
+   "fromSide": "left",
+   "toNode": "n_picard-iterations",
+   "toSide": "right",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_normal-system-cauchy__n_picard-theorem",
+   "fromNode": "n_normal-system-cauchy",
+   "fromSide": "bottom",
+   "toNode": "n_picard-theorem",
+   "toSide": "top",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_local-lipschitz-condition__n_picard-theorem",
+   "fromNode": "n_local-lipschitz-condition",
+   "fromSide": "bottom",
+   "toNode": "n_picard-theorem",
+   "toSide": "top",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_equivalent-integral-equations-systems__n_picard-theorem",
+   "fromNode": "n_equivalent-integral-equations-systems",
+   "fromSide": "left",
+   "toNode": "n_picard-theorem",
+   "toSide": "right",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_picard-iterations__n_picard-theorem",
+   "fromNode": "n_picard-iterations",
+   "fromSide": "bottom",
+   "toNode": "n_picard-theorem",
+   "toSide": "top",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_picard-iterations-properties__n_picard-theorem",
+   "fromNode": "n_picard-iterations-properties",
+   "fromSide": "bottom",
+   "toNode": "n_picard-theorem",
+   "toSide": "top",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_picard-iterations-estimate__n_picard-theorem",
+   "fromNode": "n_picard-iterations-estimate",
+   "fromSide": "left",
+   "toNode": "n_picard-theorem",
+   "toSide": "right",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_picard-uniform-convergence__n_picard-theorem",
+   "fromNode": "n_picard-uniform-convergence",
+   "fromSide": "left",
+   "toNode": "n_picard-theorem",
+   "toSide": "right",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_picard-limit-solves__n_picard-theorem",
+   "fromNode": "n_picard-limit-solves",
+   "fromSide": "bottom",
+   "toNode": "n_picard-theorem",
+   "toSide": "top",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_characteristic-polynomial__n_quasi-monomial",
+   "fromNode": "n_characteristic-polynomial",
+   "fromSide": "bottom",
+   "toNode": "n_quasi-monomial",
+   "toSide": "top",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_fundamental-system__n_real-fundamental-system",
+   "fromNode": "n_fundamental-system",
+   "fromSide": "right",
+   "toNode": "n_real-fundamental-system",
+   "toSide": "left",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_wronskian__n_real-fundamental-system",
+   "fromNode": "n_wronskian",
+   "fromSide": "bottom",
+   "toNode": "n_real-fundamental-system",
+   "toSide": "top",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_characteristic-polynomial__n_real-fundamental-system",
+   "fromNode": "n_characteristic-polynomial",
+   "fromSide": "right",
+   "toNode": "n_real-fundamental-system",
+   "toSide": "left",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_wronskian-theorem__n_real-fundamental-system",
+   "fromNode": "n_wronskian-theorem",
+   "fromSide": "bottom",
+   "toNode": "n_real-fundamental-system",
+   "toSide": "top",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_ode-order-m__n_order-m-to-system",
+   "fromNode": "n_ode-order-m",
+   "fromSide": "left",
+   "toNode": "n_order-m-to-system",
+   "toSide": "right",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_normal-system__n_order-m-to-system",
+   "fromNode": "n_normal-system",
+   "fromSide": "bottom",
+   "toNode": "n_order-m-to-system",
+   "toSide": "top",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_normal-system-solution__n_order-m-to-system",
+   "fromNode": "n_normal-system-solution",
+   "fromSide": "bottom",
+   "toNode": "n_order-m-to-system",
+   "toSide": "top",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_symmetric-form__n_separable-variables",
+   "fromNode": "n_symmetric-form",
+   "fromSide": "left",
+   "toNode": "n_separable-variables",
+   "toSide": "right",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_separable-variables__n_separation-of-variables",
+   "fromNode": "n_separable-variables",
+   "fromSide": "bottom",
+   "toNode": "n_separation-of-variables",
+   "toSide": "top",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_separated-variables__n_separation-of-variables",
+   "fromNode": "n_separated-variables",
+   "fromSide": "bottom",
+   "toNode": "n_separation-of-variables",
+   "toSide": "top",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_symmetric-form__n_singular-point",
+   "fromNode": "n_symmetric-form",
+   "fromSide": "left",
+   "toNode": "n_singular-point",
+   "toSide": "right",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_uniqueness-point__n_singular-solution",
+   "fromNode": "n_uniqueness-point",
+   "fromSide": "top",
+   "toNode": "n_singular-solution",
+   "toSide": "bottom",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_solution-on-interval__n_singular-solution",
+   "fromNode": "n_solution-on-interval",
+   "fromSide": "left",
+   "toNode": "n_singular-solution",
+   "toSide": "right",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_symmetric-form-integral__n_smooth-integral-theorem",
+   "fromNode": "n_symmetric-form-integral",
+   "fromSide": "left",
+   "toNode": "n_smooth-integral-theorem",
+   "toSide": "right",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_singular-point__n_smooth-integral-theorem",
+   "fromNode": "n_singular-point",
+   "fromSide": "bottom",
+   "toNode": "n_smooth-integral-theorem",
+   "toSide": "top",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_symmetric-form-cauchy__n_smooth-integral-theorem",
+   "fromNode": "n_symmetric-form-cauchy",
+   "fromSide": "bottom",
+   "toNode": "n_smooth-integral-theorem",
+   "toSide": "top",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_normal-system__n_normal-system-solution",
+   "fromNode": "n_normal-system",
+   "fromSide": "bottom",
+   "toNode": "n_normal-system-solution",
+   "toSide": "top",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_normal-system-vector-form__n_normal-system-solution",
+   "fromNode": "n_normal-system-vector-form",
+   "fromSide": "left",
+   "toNode": "n_normal-system-solution",
+   "toSide": "right",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_ode-first-order-explicit__n_solution-on-interval",
+   "fromNode": "n_ode-first-order-explicit",
+   "fromSide": "right",
+   "toNode": "n_solution-on-interval",
+   "toSide": "left",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_cauchy-problem__n_integral-equation-solution",
+   "fromNode": "n_cauchy-problem",
+   "fromSide": "right",
+   "toNode": "n_integral-equation-solution",
+   "toSide": "left",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_linear-first-order__n_linear-first-order-method",
+   "fromNode": "n_linear-first-order",
+   "fromSide": "right",
+   "toNode": "n_linear-first-order-method",
+   "toSide": "left",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_separation-of-variables__n_linear-first-order-method",
+   "fromNode": "n_separation-of-variables",
+   "fromSide": "right",
+   "toNode": "n_linear-first-order-method",
+   "toSide": "left",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_exact-equation__n_exact-equation-method",
+   "fromNode": "n_exact-equation",
+   "fromSide": "left",
+   "toNode": "n_exact-equation-method",
+   "toSide": "right",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_exact-equation-criterion__n_exact-equation-method",
+   "fromNode": "n_exact-equation-criterion",
+   "fromSide": "left",
+   "toNode": "n_exact-equation-method",
+   "toSide": "right",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_inhomogeneous-linear-ode-n__n_lagrange-theorem",
+   "fromNode": "n_inhomogeneous-linear-ode-n",
+   "fromSide": "right",
+   "toNode": "n_lagrange-theorem",
+   "toSide": "left",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_fundamental-system__n_lagrange-theorem",
+   "fromNode": "n_fundamental-system",
+   "fromSide": "right",
+   "toNode": "n_lagrange-theorem",
+   "toSide": "left",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_local-lipschitz-condition__n_lipschitz-on-compacts",
+   "fromNode": "n_local-lipschitz-condition",
+   "fromSide": "bottom",
+   "toNode": "n_lipschitz-on-compacts",
+   "toSide": "top",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_lipschitz-condition__n_lipschitz-on-compacts",
+   "fromNode": "n_lipschitz-condition",
+   "fromSide": "left",
+   "toNode": "n_lipschitz-on-compacts",
+   "toSide": "right",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_complete-solution__n_complete-solution-compact",
+   "fromNode": "n_complete-solution",
+   "fromSide": "right",
+   "toNode": "n_complete-solution-compact",
+   "toSide": "left",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_lipschitz-on-compacts__n_complete-solution-compact",
+   "fromNode": "n_lipschitz-on-compacts",
+   "fromSide": "right",
+   "toNode": "n_complete-solution-compact",
+   "toSide": "left",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_direction-field__n_direction-field-theorem",
+   "fromNode": "n_direction-field",
+   "fromSide": "bottom",
+   "toNode": "n_direction-field-theorem",
+   "toSide": "top",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_integral-curve__n_direction-field-theorem",
+   "fromNode": "n_integral-curve",
+   "fromSide": "right",
+   "toNode": "n_direction-field-theorem",
+   "toSide": "left",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_complete-solution__n_complete-solution-existence",
+   "fromNode": "n_complete-solution",
+   "fromSide": "bottom",
+   "toNode": "n_complete-solution-existence",
+   "toSide": "top",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_picard-theorem__n_complete-solution-existence",
+   "fromNode": "n_picard-theorem",
+   "fromSide": "bottom",
+   "toNode": "n_complete-solution-existence",
+   "toSide": "top",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_uniqueness-theorem__n_complete-solution-existence",
+   "fromNode": "n_uniqueness-theorem",
+   "fromSide": "left",
+   "toNode": "n_complete-solution-existence",
+   "toSide": "right",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_fundamental-matrix__n_fundamental-matrix-existence",
+   "fromNode": "n_fundamental-matrix",
+   "fromSide": "left",
+   "toNode": "n_fundamental-matrix-existence",
+   "toSide": "right",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_homogeneous-system-wronskian-theorem__n_fundamental-matrix-existence",
+   "fromNode": "n_homogeneous-system-wronskian-theorem",
+   "fromSide": "left",
+   "toNode": "n_fundamental-matrix-existence",
+   "toSide": "right",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_linear-system-existence-uniqueness__n_fundamental-matrix-existence",
+   "fromNode": "n_linear-system-existence-uniqueness",
+   "fromSide": "left",
+   "toNode": "n_fundamental-matrix-existence",
+   "toSide": "right",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_fundamental-system__n_fundamental-system-existence",
+   "fromNode": "n_fundamental-system",
+   "fromSide": "bottom",
+   "toNode": "n_fundamental-system-existence",
+   "toSide": "top",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_wronskian-theorem__n_fundamental-system-existence",
+   "fromNode": "n_wronskian-theorem",
+   "fromSide": "left",
+   "toNode": "n_fundamental-system-existence",
+   "toSide": "right",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_linear-ode-n-existence-uniqueness__n_fundamental-system-existence",
+   "fromNode": "n_linear-ode-n-existence-uniqueness",
+   "fromSide": "bottom",
+   "toNode": "n_fundamental-system-existence",
+   "toSide": "top",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_integrating-factor__n_integrating-factor-theorem",
+   "fromNode": "n_integrating-factor",
+   "fromSide": "left",
+   "toNode": "n_integrating-factor-theorem",
+   "toSide": "right",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_exact-equation-criterion__n_integrating-factor-theorem",
+   "fromNode": "n_exact-equation-criterion",
+   "fromSide": "left",
+   "toNode": "n_integrating-factor-theorem",
+   "toSide": "right",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_system-wronskian__n_homogeneous-system-wronskian-theorem",
+   "fromNode": "n_system-wronskian",
+   "fromSide": "right",
+   "toNode": "n_homogeneous-system-wronskian-theorem",
+   "toSide": "left",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_linear-dependence-vector-functions__n_homogeneous-system-wronskian-theorem",
+   "fromNode": "n_linear-dependence-vector-functions",
+   "fromSide": "bottom",
+   "toNode": "n_homogeneous-system-wronskian-theorem",
+   "toSide": "top",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_linear-system-existence-uniqueness__n_homogeneous-system-wronskian-theorem",
+   "fromNode": "n_linear-system-existence-uniqueness",
+   "fromSide": "bottom",
+   "toNode": "n_homogeneous-system-wronskian-theorem",
+   "toSide": "top",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_homogeneous-system-solution-space__n_homogeneous-system-wronskian-theorem",
+   "fromNode": "n_homogeneous-system-solution-space",
+   "fromSide": "right",
+   "toNode": "n_homogeneous-system-wronskian-theorem",
+   "toSide": "left",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_wronskian__n_wronskian-theorem",
+   "fromNode": "n_wronskian",
+   "fromSide": "bottom",
+   "toNode": "n_wronskian-theorem",
+   "toSide": "top",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_linear-dependence-functions__n_wronskian-theorem",
+   "fromNode": "n_linear-dependence-functions",
+   "fromSide": "right",
+   "toNode": "n_wronskian-theorem",
+   "toSide": "left",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_linear-ode-n-existence-uniqueness__n_wronskian-theorem",
+   "fromNode": "n_linear-ode-n-existence-uniqueness",
+   "fromSide": "right",
+   "toNode": "n_wronskian-theorem",
+   "toSide": "left",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_operator-l-linearity__n_wronskian-theorem",
+   "fromNode": "n_operator-l-linearity",
+   "fromSide": "top",
+   "toNode": "n_wronskian-theorem",
+   "toSide": "bottom",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_fundamental-matrix__n_fundamental-matrix-equation",
+   "fromNode": "n_fundamental-matrix",
+   "fromSide": "left",
+   "toNode": "n_fundamental-matrix-equation",
+   "toSide": "right",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_fundamental-matrix__n_fundamental-matrix-general-form",
+   "fromNode": "n_fundamental-matrix",
+   "fromSide": "bottom",
+   "toNode": "n_fundamental-matrix-general-form",
+   "toSide": "top",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_homogeneous-system-general-solution__n_fundamental-matrix-general-form",
+   "fromNode": "n_homogeneous-system-general-solution",
+   "fromSide": "right",
+   "toNode": "n_fundamental-matrix-general-form",
+   "toSide": "left",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_fundamental-matrix__n_homogeneous-system-general-solution",
+   "fromNode": "n_fundamental-matrix",
+   "fromSide": "left",
+   "toNode": "n_homogeneous-system-general-solution",
+   "toSide": "right",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_linear-system-existence-uniqueness__n_homogeneous-system-general-solution",
+   "fromNode": "n_linear-system-existence-uniqueness",
+   "fromSide": "left",
+   "toNode": "n_homogeneous-system-general-solution",
+   "toSide": "right",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_homogeneous-system-wronskian-theorem__n_homogeneous-system-general-solution",
+   "fromNode": "n_homogeneous-system-wronskian-theorem",
+   "fromSide": "left",
+   "toNode": "n_homogeneous-system-general-solution",
+   "toSide": "right",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_fundamental-system__n_homogeneous-general-solution",
+   "fromNode": "n_fundamental-system",
+   "fromSide": "bottom",
+   "toNode": "n_homogeneous-general-solution",
+   "toSide": "top",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_wronskian-theorem__n_homogeneous-general-solution",
+   "fromNode": "n_wronskian-theorem",
+   "fromSide": "left",
+   "toNode": "n_homogeneous-general-solution",
+   "toSide": "right",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_linear-ode-n-existence-uniqueness__n_homogeneous-general-solution",
+   "fromNode": "n_linear-ode-n-existence-uniqueness",
+   "fromSide": "bottom",
+   "toNode": "n_homogeneous-general-solution",
+   "toSide": "top",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_operator-l-linearity__n_homogeneous-general-solution",
+   "fromNode": "n_operator-l-linearity",
+   "fromSide": "left",
+   "toNode": "n_homogeneous-general-solution",
+   "toSide": "right",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_inhomogeneous-linear-ode-n__n_inhomogeneous-general-solution",
+   "fromNode": "n_inhomogeneous-linear-ode-n",
+   "fromSide": "bottom",
+   "toNode": "n_inhomogeneous-general-solution",
+   "toSide": "top",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_homogeneous-general-solution__n_inhomogeneous-general-solution",
+   "fromNode": "n_homogeneous-general-solution",
+   "fromSide": "bottom",
+   "toNode": "n_inhomogeneous-general-solution",
+   "toSide": "top",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_inhomogeneous-linear-system__n_inhomogeneous-system-general-solution",
+   "fromNode": "n_inhomogeneous-linear-system",
+   "fromSide": "right",
+   "toNode": "n_inhomogeneous-system-general-solution",
+   "toSide": "left",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_homogeneous-system-general-solution__n_inhomogeneous-system-general-solution",
+   "fromNode": "n_homogeneous-system-general-solution",
+   "fromSide": "right",
+   "toNode": "n_inhomogeneous-system-general-solution",
+   "toSide": "left",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_separated-variables__n_separated-variables-integral-theorem",
+   "fromNode": "n_separated-variables",
+   "fromSide": "right",
+   "toNode": "n_separated-variables-integral-theorem",
+   "toSide": "left",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_symmetric-form-integral__n_separated-variables-integral-theorem",
+   "fromNode": "n_symmetric-form-integral",
+   "fromSide": "bottom",
+   "toNode": "n_separated-variables-integral-theorem",
+   "toSide": "top",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_exact-equation__n_exact-equation-integral-theorem",
+   "fromNode": "n_exact-equation",
+   "fromSide": "left",
+   "toNode": "n_exact-equation-integral-theorem",
+   "toSide": "right",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_symmetric-form-integral__n_exact-equation-integral-theorem",
+   "fromNode": "n_symmetric-form-integral",
+   "fromSide": "left",
+   "toNode": "n_exact-equation-integral-theorem",
+   "toSide": "right",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_homogeneous-linear-ode-n__n_operator-l-linearity",
+   "fromNode": "n_homogeneous-linear-ode-n",
+   "fromSide": "bottom",
+   "toNode": "n_operator-l-linearity",
+   "toSide": "top",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_homogeneous-linear-system__n_homogeneous-system-solution-space",
+   "fromNode": "n_homogeneous-linear-system",
+   "fromSide": "bottom",
+   "toNode": "n_homogeneous-system-solution-space",
+   "toSide": "top",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_homogeneous-linear-system__n_matrix-trace",
+   "fromNode": "n_homogeneous-linear-system",
+   "fromSide": "bottom",
+   "toNode": "n_matrix-trace",
+   "toSide": "top",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_uniqueness-point__n_uniqueness-domain",
+   "fromNode": "n_uniqueness-point",
+   "fromSide": "right",
+   "toNode": "n_uniqueness-domain",
+   "toSide": "left",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_uniqueness-point__n_symmetric-form-uniqueness-point",
+   "fromNode": "n_uniqueness-point",
+   "fromSide": "right",
+   "toNode": "n_symmetric-form-uniqueness-point",
+   "toSide": "left",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_symmetric-form-cauchy__n_symmetric-form-uniqueness-point",
+   "fromNode": "n_symmetric-form-cauchy",
+   "fromSide": "right",
+   "toNode": "n_symmetric-form-uniqueness-point",
+   "toSide": "left",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_cauchy-problem__n_uniqueness-point",
+   "fromNode": "n_cauchy-problem",
+   "fromSide": "bottom",
+   "toNode": "n_uniqueness-point",
+   "toSide": "top",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_symmetric-form-uniqueness-point__n_symmetric-form-uniqueness",
+   "fromNode": "n_symmetric-form-uniqueness-point",
+   "fromSide": "bottom",
+   "toNode": "n_symmetric-form-uniqueness",
+   "toSide": "top",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_uniqueness-theorem-first-order__n_symmetric-form-uniqueness",
+   "fromNode": "n_uniqueness-theorem-first-order",
+   "fromSide": "right",
+   "toNode": "n_symmetric-form-uniqueness",
+   "toSide": "left",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_uniqueness-point__n_uniqueness-theorem-first-order",
+   "fromNode": "n_uniqueness-point",
+   "fromSide": "bottom",
+   "toNode": "n_uniqueness-theorem-first-order",
+   "toSide": "top",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_uniqueness-domain__n_uniqueness-theorem",
+   "fromNode": "n_uniqueness-domain",
+   "fromSide": "right",
+   "toNode": "n_uniqueness-theorem",
+   "toSide": "left",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_gronwall-lemma__n_uniqueness-theorem",
+   "fromNode": "n_gronwall-lemma",
+   "fromSide": "right",
+   "toNode": "n_uniqueness-theorem",
+   "toSide": "left",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_local-lipschitz-condition__n_uniqueness-theorem",
+   "fromNode": "n_local-lipschitz-condition",
+   "fromSide": "right",
+   "toNode": "n_uniqueness-theorem",
+   "toSide": "left",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_equivalent-integral-equations-systems__n_uniqueness-theorem",
+   "fromNode": "n_equivalent-integral-equations-systems",
+   "fromSide": "bottom",
+   "toNode": "n_uniqueness-theorem",
+   "toSide": "top",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_normal-system__n_normal-system-vector-form",
+   "fromNode": "n_normal-system",
+   "fromSide": "right",
+   "toNode": "n_normal-system-vector-form",
+   "toSide": "left",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_vector-functions__n_normal-system-vector-form",
+   "fromNode": "n_vector-functions",
+   "fromSide": "bottom",
+   "toNode": "n_normal-system-vector-form",
+   "toSide": "top",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_homogeneous-linear-ode-n__n_wronskian",
+   "fromNode": "n_homogeneous-linear-ode-n",
+   "fromSide": "bottom",
+   "toNode": "n_wronskian",
+   "toSide": "top",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_cauchy-problem__n_example-cauchy-y-prime-2",
+   "fromNode": "n_cauchy-problem",
+   "fromSide": "bottom",
+   "toNode": "n_example-cauchy-y-prime-2",
+   "toSide": "top",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_general-solution__n_example-cauchy-y-prime-2",
+   "fromNode": "n_general-solution",
+   "fromSide": "left",
+   "toNode": "n_example-cauchy-y-prime-2",
+   "toSide": "right",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_linear-ode-n__n_example-linear-ode-3",
+   "fromNode": "n_linear-ode-n",
+   "fromSide": "bottom",
+   "toNode": "n_example-linear-ode-3",
+   "toSide": "top",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_lagrange-method-systems__n_example-lagrange-system-n1",
+   "fromNode": "n_lagrange-method-systems",
+   "fromSide": "right",
+   "toNode": "n_example-lagrange-system-n1",
+   "toSide": "left",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_linear-first-order__n_example-lagrange-system-n1",
+   "fromNode": "n_linear-first-order",
+   "fromSide": "right",
+   "toNode": "n_example-lagrange-system-n1",
+   "toSide": "left",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_lagrange-method__n_example-lagrange-n2",
+   "fromNode": "n_lagrange-method",
+   "fromSide": "left",
+   "toNode": "n_example-lagrange-n2",
+   "toSide": "right",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_wronskian__n_example-lagrange-n2",
+   "fromNode": "n_wronskian",
+   "fromSide": "left",
+   "toNode": "n_example-lagrange-n2",
+   "toSide": "right",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_direction-field__n_example-direction-field-x2-y2",
+   "fromNode": "n_direction-field",
+   "fromSide": "bottom",
+   "toNode": "n_example-direction-field-x2-y2",
+   "toSide": "top",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_uniqueness-point__n_example-nonuniqueness-sqrt",
+   "fromNode": "n_uniqueness-point",
+   "fromSide": "bottom",
+   "toNode": "n_example-nonuniqueness-sqrt",
+   "toSide": "top",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_uniqueness-theorem-first-order__n_example-nonuniqueness-sqrt",
+   "fromNode": "n_uniqueness-theorem-first-order",
+   "fromSide": "bottom",
+   "toNode": "n_example-nonuniqueness-sqrt",
+   "toSide": "top",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_euler-method-systems__n_example-system-1221",
+   "fromNode": "n_euler-method-systems",
+   "fromSide": "left",
+   "toNode": "n_example-system-1221",
+   "toSide": "right",
+   "toEnd": "arrow"
+  },
+  {
+   "id": "e_n_lagrange-method-systems__n_example-system-1221",
+   "fromNode": "n_lagrange-method-systems",
+   "fromSide": "bottom",
+   "toNode": "n_example-system-1221",
+   "toSide": "top",
+   "toEnd": "arrow"
+  }
+ ]
+}
