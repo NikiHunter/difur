@@ -1,0 +1,63 @@
+---
+type: lista-de-control
+tags:
+- examen
+---
+# Lista de control antes del examen
+
+> [!NOTE]
+> Versión para GitHub, generada por `scripts/build_views.py` a partir de la bóveda de Obsidian [`diffeq/es/Examen/Lista de control.md`](<../../../diffeq/es/Examen/Lista de control.md>). Edite la fuente, no este archivo.
+
+Marque un punto cuando pueda **escribir** el enunciado o la demostración sin ayuda. Los enlaces llevan a las notas donde todo está recogido de las diapositivas.
+
+## Definiciones que hay que saber literalmente
+
+- [ ] Solución de una EDO en un intervalo, curva integral, problema de Cauchy — [Solución de una EDO en un intervalo](<../Conceptos/Solución de una EDO en un intervalo.md>), [Curva integral](<../Conceptos/Curva integral.md>), [Problema de Cauchy](<../Conceptos/Problema de Cauchy.md>)
+- [ ] Punto de unicidad; soluciones singular, general y particular — [Punto de unicidad](<../Conceptos/Punto de unicidad.md>), [Solución singular](<../Conceptos/Solución singular.md>), [Solución general](<../Conceptos/Solución general.md>)
+- [ ] Campo de direcciones, isoclina — [Campo de direcciones](<../Conceptos/Campo de direcciones.md>), [Método de las isoclinas](<../Conceptos/Método de las isoclinas.md>)
+- [ ] Ecuación en forma simétrica, solución de su problema de Cauchy, punto singular — [Ecuación en forma simétrica](<../Conceptos/Ecuación en forma simétrica.md>), [Problema de Cauchy para una ecuación en forma simétrica](<../Conceptos/Problema de Cauchy para una ecuación en forma simétrica.md>), [Punto singular de una ecuación en forma simétrica](<../Conceptos/Punto singular de una ecuación en forma simétrica.md>)
+- [ ] Integral, integral suave, integral general — [Integral de una ecuación en forma simétrica](<../Conceptos/Integral de una ecuación en forma simétrica.md>), [Integral general](<../Conceptos/Integral general.md>)
+- [ ] Ecuación exacta, factor integrante — [Ecuación exacta](<../Conceptos/Ecuación exacta.md>), [Factor integrante](<../Conceptos/Factor integrante.md>)
+- [ ] Solución de la ecuación integral, poligonal de Euler, acotación uniforme y equicontinuidad — [Solución de la ecuación integral](<../Conceptos/Solución de la ecuación integral.md>), [Poligonal de Euler](<../Conceptos/Poligonal de Euler.md>), [Acotación uniforme y equicontinuidad](<../Conceptos/Acotación uniforme y equicontinuidad.md>)
+- [ ] Sistema normal y su solución, forma vectorial, normas — [Sistema normal](<../Conceptos/Sistema normal.md>), [Solución de un sistema normal](<../Conceptos/Solución de un sistema normal.md>), [Normas vectoriales](<../Conceptos/Normas vectoriales.md>), [Norma matricial](<../Conceptos/Norma matricial.md>)
+- [ ] Condición de Lipschitz (global y local), matriz jacobiana — [Condición de Lipschitz](<../Conceptos/Condición de Lipschitz.md>), [Condición de Lipschitz local](<../Conceptos/Condición de Lipschitz local.md>), [Matriz jacobiana](<../Conceptos/Matriz jacobiana.md>)
+- [ ] Aproximaciones de Picard — [Iteraciones de Picard](<../Conceptos/Iteraciones de Picard.md>)
+- [ ] Dominio de unicidad, prolongación de una solución, solución completa — [Dominio de unicidad](<../Conceptos/Dominio de unicidad.md>), [Prolongación de una solución](<../Conceptos/Prolongación de una solución.md>), [Solución completa](<../Conceptos/Solución completa.md>)
+- [ ] La EDL-$`n`$ y su problema de Cauchy, wronskiano, SFS — [EDO lineal de orden n](<../Conceptos/EDO lineal de orden n.md>), [Problema de Cauchy para una EDL-n](<../Conceptos/Problema de Cauchy para una EDL-n.md>), [Wronskiano](../Conceptos/Wronskiano.md), [Sistema fundamental de soluciones](<../Conceptos/Sistema fundamental de soluciones.md>)
+- [ ] Polinomio característico, cuasimonomio — [Polinomio característico](<../Conceptos/Polinomio característico.md>), [Cuasimonomio](../Conceptos/Cuasimonomio.md)
+- [ ] Sistema lineal, dependencia lineal de funciones vectoriales, $`W(t)`$, matriz fundamental, traza — [Sistema lineal de EDO](<../Conceptos/Sistema lineal de EDO.md>), [Dependencia lineal de funciones vectoriales](<../Conceptos/Dependencia lineal de funciones vectoriales.md>), [Determinante de soluciones de un sistema lineal homogéneo](<../Conceptos/Determinante de soluciones de un sistema lineal homogéneo.md>), [Matriz fundamental](<../Conceptos/Matriz fundamental.md>), [Traza de una matriz](<../Conceptos/Traza de una matriz.md>)
+
+## Demostraciones que están en las diapositivas (lagunas en pasos concretos: véase [Lagunas](Lagunas.md))
+
+- [ ] Teoremas 1.2.1–1.2.4 sobre la forma simétrica — [Teorema de existencia para ecuaciones en forma simétrica](<../Conceptos/Teorema de existencia para ecuaciones en forma simétrica.md>), [Teorema de la función inversa para ecuaciones en forma simétrica](<../Conceptos/Teorema de la función inversa para ecuaciones en forma simétrica.md>), [Teorema de unicidad para ecuaciones en forma simétrica](<../Conceptos/Teorema de unicidad para ecuaciones en forma simétrica.md>), [Teorema de la integral suave](<../Conceptos/Teorema de la integral suave.md>)
+- [ ] Teoremas 1.3.1–1.3.4 sobre los tipos integrables — [Teorema de la integral de una ecuación con variables separadas](<../Conceptos/Teorema de la integral de una ecuación con variables separadas.md>), [Criterio de ecuación exacta](<../Conceptos/Criterio de ecuación exacta.md>), [Teorema de existencia de un factor integrante](<../Conceptos/Teorema de existencia de un factor integrante.md>)
+- [ ] El lema 1.4.1 y los lemas 1.4.2, 1.4.3, 1.4.5 para el teorema de Peano — [Lema de la ecuación integral equivalente](<../Conceptos/Lema de la ecuación integral equivalente.md>), [Lema de las propiedades de las poligonales de Euler](<../Conceptos/Lema de las propiedades de las poligonales de Euler.md>), [Lema de la desigualdad para poligonales de Euler](<../Conceptos/Lema de la desigualdad para poligonales de Euler.md>), [Lema de la acotación uniforme y equicontinuidad de las poligonales de Euler](<../Conceptos/Lema de la acotación uniforme y equicontinuidad de las poligonales de Euler.md>)
+- [ ] La proposición 2.1.1, la desigualdad entre normas, los teoremas 2.3.1–2.3.2 — [Reducción de una EDO de orden m a un sistema normal](<../Conceptos/Reducción de una EDO de orden m a un sistema normal.md>), [Normas vectoriales](<../Conceptos/Normas vectoriales.md>), [Criterio de lipschitzianidad local](<../Conceptos/Criterio de lipschitzianidad local.md>), [Teorema de las funciones lipschitzianas en compactos](<../Conceptos/Teorema de las funciones lipschitzianas en compactos.md>)
+- [ ] Los lemas 2.4.2–2.4.5 (Picard), el lema de Gronwall, el teorema 2.5.1 — [Lema de las propiedades de las iteraciones de Picard](<../Conceptos/Lema de las propiedades de las iteraciones de Picard.md>), [Lema de la estimación de las iteraciones de Picard](<../Conceptos/Lema de la estimación de las iteraciones de Picard.md>), [Lema de la convergencia uniforme de las iteraciones de Picard](<../Conceptos/Lema de la convergencia uniforme de las iteraciones de Picard.md>), [Lema del límite de las iteraciones de Picard](<../Conceptos/Lema del límite de las iteraciones de Picard.md>), [Lema de Gronwall](<../Conceptos/Lema de Gronwall.md>), [Teorema de unicidad](<../Conceptos/Teorema de unicidad.md>)
+- [ ] Teoremas 2.6.1, 2.6.2 — [Condiciones necesarias y suficientes para prolongar una solución](<../Conceptos/Condiciones necesarias y suficientes para prolongar una solución.md>), [Teorema de existencia de una solución completa](<../Conceptos/Teorema de existencia de una solución completa.md>)
+- [ ] Teoremas 3.2.2–3.2.4, 3.4.1, 3.4.2, lemas 3.3.2, 3.3.4 — [Teorema de las propiedades del wronskiano](<../Conceptos/Teorema de las propiedades del wronskiano.md>), [Teorema de existencia de un sistema fundamental](<../Conceptos/Teorema de existencia de un sistema fundamental.md>), [Teorema de la solución general de una EDLH-n](<../Conceptos/Teorema de la solución general de una EDLH-n.md>), [Teorema de la solución general de una EDLNH-n](<../Conceptos/Teorema de la solución general de una EDLNH-n.md>), [Teorema que justifica el método de Lagrange](<../Conceptos/Teorema que justifica el método de Lagrange.md>), [Lema de la raíz múltiple del polinomio característico](<../Conceptos/Lema de la raíz múltiple del polinomio característico.md>), [Sistema fundamental real de soluciones](<../Conceptos/Sistema fundamental real de soluciones.md>)
+- [ ] Teoremas 4.2.1–4.2.6, 4.3.1, lema 4.5.1, teorema 4.5.1 — [Teorema del conjunto de soluciones de un sistema lineal homogéneo](<../Conceptos/Teorema del conjunto de soluciones de un sistema lineal homogéneo.md>), [Teorema de las propiedades de las soluciones de un sistema lineal homogéneo](<../Conceptos/Teorema de las propiedades de las soluciones de un sistema lineal homogéneo.md>), [Teorema de existencia de una matriz fundamental](<../Conceptos/Teorema de existencia de una matriz fundamental.md>), [Teorema de la solución general de un sistema lineal homogéneo](<../Conceptos/Teorema de la solución general de un sistema lineal homogéneo.md>), [Teorema de la forma general de una matriz fundamental](<../Conceptos/Teorema de la forma general de una matriz fundamental.md>), [Teorema de las propiedades de la matriz fundamental](<../Conceptos/Teorema de las propiedades de la matriz fundamental.md>), [Teorema de la solución general de un sistema lineal no homogéneo](<../Conceptos/Teorema de la solución general de un sistema lineal no homogéneo.md>), [Lema de la derivada de un determinante](<../Conceptos/Lema de la derivada de un determinante.md>), [Fórmula de Ostrogradski–Liouville](<../Conceptos/Fórmula de Ostrogradski–Liouville.md>)
+
+## Lo que las diapositivas solo enuncian (saber el enunciado y señalar la laguna con honestidad)
+
+- [ ] El teorema de unicidad 1.1.2, el teorema 1.2.5, el lema de Arzelà–Ascoli — [Teorema de unicidad para EDO de primer orden](<../Conceptos/Teorema de unicidad para EDO de primer orden.md>), [Integral general](<../Conceptos/Integral general.md>), [Lema de Arzelà–Ascoli](<../Conceptos/Lema de Arzelà–Ascoli.md>)
+- [ ] El lema 2.4.1, el teorema 2.5.2, el teorema 2.6.3 — [Lema de las ecuaciones integrales equivalentes para sistemas](<../Conceptos/Lema de las ecuaciones integrales equivalentes para sistemas.md>), [Teorema de existencia y unicidad](<../Conceptos/Teorema de existencia y unicidad.md>), [Teorema de la solución completa y un compacto](<../Conceptos/Teorema de la solución completa y un compacto.md>)
+- [ ] El teorema 3.2.1, los lemas 3.3.1 y 3.3.3, los puntos del método de Euler — [Teorema de la linealidad del operador L](<../Conceptos/Teorema de la linealidad del operador L.md>), [Polinomio característico](<../Conceptos/Polinomio característico.md>), [Lema de la independencia lineal de los cuasimonomios](<../Conceptos/Lema de la independencia lineal de los cuasimonomios.md>), [Método de Euler](<../Conceptos/Método de Euler.md>)
+- [ ] El teorema 4.1.1, los casos 1 y 3 del método de Euler para sistemas — [Teorema de existencia y unicidad para sistemas lineales](<../Conceptos/Teorema de existencia y unicidad para sistemas lineales.md>), [Método de Euler para sistemas lineales](<../Conceptos/Método de Euler para sistemas lineales.md>)
+
+La lista completa de lagunas está en [Lagunas](Lagunas.md).
+
+## Erratas de las diapositivas: no copiarlas literalmente
+
+| Dónde | En la diapositiva | Correcto | Marcador |
+|---|---|---|---|
+| L4, diap. 8 | $`f(x,\varphi(s))`$ en (1.4.2) | $`f(s,\varphi(s))`$ | ⟦F-L04P08⟧ |
+| L5, diap. 8 | $`h=\min\{a,\frac bm\}`$ | $`\frac bM`$ | ⟦S-L05P08⟧ |
+| L3, diap. 18 | $`f(w)=\frac{mw_y-nw_x}{n_x-m_y}`$ en (S) | $`\frac{n_x-m_y}{mw_y-nw_x}`$ | ⟦M-L03P18⟧ |
+| L2, diap. 23 | $`\frac{\partial u}{\partial x}=-\frac{\partial u}{\partial y}\frac mn`$ | sin el signo menos | ⟦T-L02P23⟧ |
+| L6, diap. 8 | $`f(t,y_1,\dots,y_{m-1})`$ | $`f(t,y_1,\dots,y_m)`$ | ⟦T-L06P08⟧ |
+| L11b, diap. 9 | $`-p_n(t)y_n`$ | $`-p_1(t)y_n`$ | ⟦T-L11bP09⟧ |
+| L14, diap. 9 | $`\alpha_2'=-\frac{x_1f}{W}`$ | $`+\frac{x_1f}{W}`$ | ⟦M-L14P09⟧ |
+| L16, diap. 5 | $`\int_{t_0}^{t_1}`$ en la fórmula de Liouville | $`\int_{t_0}^{t}`$ | ⟦T-L16P05⟧ |
+
+La tabla procede de [Registro de incidencias](<../Registro de incidencias.md>) (decisión del 28.10.2026: correcciones evidentes aceptadas). ([L4, diap. 8](../Fuentes/Texto/Lec04-es.md#s8), [L5, diap. 8](../Fuentes/Texto/Lec05-es.md#s8), [L3, diap. 18](../Fuentes/Texto/Lec03-es.md#s18), [L2, diap. 23](../Fuentes/Texto/Lec02-es.md#s23), [L6, diap. 8](../Fuentes/Texto/Lec06-es.md#s8), [L11b, diap. 9](../Fuentes/Texto/Lec11b-es.md#s9), [L14, diap. 9](../Fuentes/Texto/Lec14-es.md#s9), [L16, diap. 5](../Fuentes/Texto/Lec16-es.md#s5))
