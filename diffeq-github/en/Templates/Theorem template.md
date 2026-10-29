@@ -14,14 +14,14 @@ tags:
 
 > **Theorem X.Y.Z**
 >
-> The statement verbatim from the slide `([[LecNN.pdf#page=N|ЛN, sl. N]])`
+> The statement verbatim from the slide `([[LecNN.pdf#page=N|LN, sl. N]])`
 
 <a id="proof"></a>
 
 <details>
 <summary><b>Proof (boards)</b></summary>
 
-Proof steps in the order of the boards; after each fragment, a reference to its board `([[LecNN.pdf#page=N|ЛN, sl. N]])`. Do not add what is not on the boards.
+Proof steps in the order of the boards; after each fragment, a reference to its board `([[LecNN.pdf#page=N|LN, sl. N]])`. Do not add what is not on the boards.
 
 </details>
 

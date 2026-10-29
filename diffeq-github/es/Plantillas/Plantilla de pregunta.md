@@ -16,25 +16,25 @@ tags:
 
 > **Respuesta en 30 segundos**
 >
-> Dos o tres frases, cada una con una referencia `([[LecNN.pdf#page=N|ЛN, diap. N]])`.
+> Dos o tres frases, cada una con una referencia `([[LecNN.pdf#page=N|LN, diap. N]])`.
 
 ## Respuesta detallada
 
 ### Definiciones
 
-`![[Понятие#^def]]`
+`![[Concepto#^def]]`
 
 ### Teorema
 
-`![[Теорема#^thm]]`
+`![[Teorema#^thm]]`
 
 ### Demostración
 
-`![[Теорема#^proof]]`
+`![[Teorema#^proof]]`
 
 ### Ejemplo
 
-`![[Пример#^example]]`
+`![[Ejemplo#^example]]`
 
 > [!IMPORTANT]
 > **Lo que falta en las diapositivas**

@@ -12,7 +12,7 @@ Una bóveda de Obsidian para el curso de D. E. Apushkinskaya (RUDN), otoño de 2
 
 > [!info] Qué contiene la bóveda
 > - **Fuentes.** 17 transcripciones página a página `Fuentes/Texto/Lec01-es.md` … `Lec16-es.md`: una sección `## Diapositiva N — … ^sN` por página del PDF, con la incrustación `![[LecNN.pdf#page=N&height=400]]`. Figuras: [[README|README]]; inventario: [[Manifiesto de fuentes|MANIFEST]].
-> - **Conceptos** (117 notas, `Conceptos/`): una noción por nota; definiciones, teoremas, lemas con las demostraciones de las diapositivas, métodos con algoritmos. Cada afirmación tiene una referencia a la diapositiva `([[LecNN.pdf#page=N|ЛN, diap. N]])`.
+> - **Conceptos** (117 notas, `Conceptos/`): una noción por nota; definiciones, teoremas, lemas con las demostraciones de las diapositivas, métodos con algoritmos. Cada afirmación tiene una referencia a la diapositiva `([[LecNN.pdf#page=N|LN, diap. N]])`.
 > - **Ejemplos** (7 ejemplos resueltos de las diapositivas, `Ejemplos/`).
 > - **Registro de incidencias**: [[Registro de incidencias]] (62 marcadores `⟦ID⟧`); lagunas en la base de demostraciones: [[Lagunas|Lagunas]].
 
@@ -149,7 +149,7 @@ Estados: `verified` — 117, `needs-check` — 7 (notas con marcadores abiertos)
 
 1. **Etapa 1 — fuentes (hecha, ambas partes).** Transcripción página a página, figuras, registro de incidencias.
 2. **Etapa 2 — notas atómicas (hecha).** `Conceptos/`, `Ejemplos/`, el mapa de temas de arriba, [[Mapa del curso.canvas|canvas]]. Todas las fórmulas se cotejaron con las imágenes de las páginas.
-3. **Etapa 3 — respuestas escritas (hecha).** Las 63 notas `Preguntas/Q01 … Q63` se componen incrustando los bloques `![[Понятие#^def]]`, `![[Понятие#^thm]]`, `![[Понятие#^proof]]`; los materiales de estudio están en la sección «Examen» de arriba.
+3. **Etapa 3 — respuestas escritas (hecha).** Las 63 notas `Preguntas/Q01 … Q63` se componen incrustando los bloques `![[Concepto#^def]]`, `![[Concepto#^thm]]`, `![[Concepto#^proof]]`; los materiales de estudio están en la sección «Examen» de arriba.
 
 Plantillas: [[Plantilla de diapositiva|diapositiva]] · [[Plantilla de concepto|concepto]] · [[Plantilla de teorema|teorema]] · [[Plantilla de método|método]] · [[Plantilla de ejemplo|ejemplo]] · [[Plantilla de pregunta|pregunta]] (la carpeta de plantillas se define en `.obsidian/templates.json`). Grafo: colores por capítulo (etiquetas `ode/…`), preguntas en rojo, ejemplos en naranja, fuentes en gris (`.obsidian/graph.json`).
 

@@ -13,25 +13,25 @@ time_to_answer: "5 min"
 # Qnn. The verbatim wording of the question from the list
 
 > [!abstract] Answer in 30 seconds
-> Two or three sentences, each with a reference `([[LecNN.pdf#page=N|ЛN, sl. N]])`.
+> Two or three sentences, each with a reference `([[LecNN.pdf#page=N|LN, sl. N]])`.
 
 ## Detailed answer
 
 ### Definitions
 
-`![[Понятие#^def]]`
+`![[Concept#^def]]`
 
 ### Theorem
 
-`![[Теорема#^thm]]`
+`![[Theorem#^thm]]`
 
 ### Proof
 
-`![[Теорема#^proof]]`
+`![[Theorem#^proof]]`
 
 ### Example
 
-`![[Пример#^example]]`
+`![[Example#^example]]`
 
 > [!gap] What the slides lack
 > The part of the question that the slides do not answer; duplicate it in “Exam/Gaps”.

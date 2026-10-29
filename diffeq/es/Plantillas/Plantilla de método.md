@@ -10,13 +10,13 @@ status: draft
 ---
 # {{title}}
 
-Se aplica a una ecuación de tal tipo (es obligatorio enlazar la nota sobre el tipo de ecuación) `([[LecNN.pdf#page=N|ЛN, diap. N]])`.
+Se aplica a una ecuación de tal tipo (es obligatorio enlazar la nota sobre el tipo de ecuación) `([[LecNN.pdf#page=N|LN, diap. N]])`.
 
 > [!tip] Algoritmo (según la diapositiva)
 > 1. Un paso de la diapositiva.
 > 2. Un paso de la diapositiva.
 >
-> `([[LecNN.pdf#page=N|ЛN, diap. N]])`
+> `([[LecNN.pdf#page=N|LN, diap. N]])`
 
 ^algo
 

@@ -16,25 +16,25 @@ tags:
 
 > **Answer in 30 seconds**
 >
-> Two or three sentences, each with a reference `([[LecNN.pdf#page=N|ЛN, sl. N]])`.
+> Two or three sentences, each with a reference `([[LecNN.pdf#page=N|LN, sl. N]])`.
 
 ## Detailed answer
 
 ### Definitions
 
-`![[Понятие#^def]]`
+`![[Concept#^def]]`
 
 ### Theorem
 
-`![[Теорема#^thm]]`
+`![[Theorem#^thm]]`
 
 ### Proof
 
-`![[Теорема#^proof]]`
+`![[Theorem#^proof]]`
 
 ### Example
 
-`![[Пример#^example]]`
+`![[Example#^example]]`
 
 > [!IMPORTANT]
 > **What the slides lack**

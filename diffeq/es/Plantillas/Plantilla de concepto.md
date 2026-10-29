@@ -11,11 +11,11 @@ status: draft
 # {{title}}
 
 > [!definition] Definición X.Y.Z
-> El texto de la definición literal de la diapositiva, con las fórmulas como en la diapositiva. Referencia a la diapositiva al final: `([[LecNN.pdf#page=N|ЛN, diap. N]])`
+> El texto de la definición literal de la diapositiva, con las fórmulas como en la diapositiva. Referencia a la diapositiva al final: `([[LecNN.pdf#page=N|LN, diap. N]])`
 
 ^def
 
-Explicaciones y anotaciones manuscritas de las diapositivas, en párrafos aparte, cada uno con su propia referencia `([[LecNN.pdf#page=N|ЛN, diap. N]])`.
+Explicaciones y anotaciones manuscritas de las diapositivas, en párrafos aparte, cada uno con su propia referencia `([[LecNN.pdf#page=N|LN, diap. N]])`.
 
 > [!warning] ⟦ID⟧ Un punto dudoso
 > Qué hay en la diapositiva y qué suscita dudas; la misma fila va al registro de incidencias. Para una corrección aceptada, mostrar la versión de la diapositiva.

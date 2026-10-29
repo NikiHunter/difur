@@ -14,9 +14,9 @@ tags:
 
 > **Definición X.Y.Z**
 >
-> El texto de la definición literal de la diapositiva, con las fórmulas como en la diapositiva. Referencia a la diapositiva al final: `([[LecNN.pdf#page=N|ЛN, diap. N]])`
+> El texto de la definición literal de la diapositiva, con las fórmulas como en la diapositiva. Referencia a la diapositiva al final: `([[LecNN.pdf#page=N|LN, diap. N]])`
 
-Explicaciones y anotaciones manuscritas de las diapositivas, en párrafos aparte, cada uno con su propia referencia `([[LecNN.pdf#page=N|ЛN, diap. N]])`.
+Explicaciones y anotaciones manuscritas de las diapositivas, en párrafos aparte, cada uno con su propia referencia `([[LecNN.pdf#page=N|LN, diap. N]])`.
 
 > [!WARNING]
 > **⟦ID⟧ Un punto dudoso**

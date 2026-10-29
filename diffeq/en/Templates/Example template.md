@@ -11,7 +11,7 @@ status: draft
 # {{title}}
 
 > [!example] Example (slide or board)
-> The problem and the solution — as on the slide, with intermediate computations `([[LecNN.pdf#page=N|ЛN, sl. N]])`
+> The problem and the solution — as on the slide, with intermediate computations `([[LecNN.pdf#page=N|LN, sl. N]])`
 
 ^example
 

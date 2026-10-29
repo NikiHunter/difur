@@ -11,7 +11,7 @@ status: draft
 # {{title}}
 
 > [!example] Ejemplo (diapositiva o pizarra)
-> El enunciado y la solución, como en la diapositiva, con los cálculos intermedios `([[LecNN.pdf#page=N|ЛN, diap. N]])`
+> El enunciado y la solución, como en la diapositiva, con los cálculos intermedios `([[LecNN.pdf#page=N|LN, diap. N]])`
 
 ^example
 

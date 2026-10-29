@@ -16,7 +16,7 @@ An Obsidian vault for the course by D. E. Apushkinskaya (RUDN), autumn 2025. **B
 > **What the vault contains**
 >
 > - **Sources.** 17 page-by-page transcriptions `Sources/Text/Lec01-en.md` … `Lec16-en.md`: one section `## Slide N — … ^sN` per PDF page, with the embed `![[LecNN.pdf#page=N&height=400]]`. Figures — [README](../Источники/Рисунки/README.md), the inventory — [MANIFEST](<Sources/Source manifest.md>).
-> - **Concepts** (117 notes, `Concepts/`): one notion per note; definitions, theorems, lemmas with the proofs from the slides, methods with algorithms. Every statement has a slide reference `([[LecNN.pdf#page=N|ЛN, sl. N]])`.
+> - **Concepts** (117 notes, `Concepts/`): one notion per note; definitions, theorems, lemmas with the proofs from the slides, methods with algorithms. Every statement has a slide reference `([[LecNN.pdf#page=N|LN, sl. N]])`.
 > - **Examples** (7 worked examples from the slides, `Examples/`).
 > - **Issues register** — [Issues register](<Issues register.md>) (62 `⟦ID⟧` markers); gaps in the evidence base — [Gaps](Exam/Gaps.md).
 
@@ -155,7 +155,7 @@ Statuses: `verified` — 117, `needs-check` — 7 (notes with open markers).
 
 1. **Stage 1 — sources (done, both parts).** Page-by-page transcription, figures, issues register.
 2. **Stage 2 — atomic notes (done).** `Concepts/`, `Examples/`, the map of topics above, [canvas](<../../diffeq/en/Course map.canvas>) (Obsidian canvas). All formulas were checked against the page images.
-3. **Stage 3 — written answers (done).** The 63 notes `Questions/Q01 … Q63` are assembled by embedding the blocks `![[Понятие#^def]]`, `![[Понятие#^thm]]`, `![[Понятие#^proof]]`; the study materials are in the “Exam” section above.
+3. **Stage 3 — written answers (done).** The 63 notes `Questions/Q01 … Q63` are assembled by embedding the blocks `![[Concept#^def]]`, `![[Concept#^thm]]`, `![[Concept#^proof]]`; the study materials are in the “Exam” section above.
 
 Templates: [slide](<Templates/Slide template.md>) · [concept](<Templates/Concept template.md>) · [theorem](<Templates/Theorem template.md>) · [method](<Templates/Method template.md>) · [example](<Templates/Example template.md>) · [question](<Templates/Question template.md>) (the template folder is set in `.obsidian/templates.json`). Graph: colours by chapter (tags `ode/…`), questions red, examples orange, sources grey (`.obsidian/graph.json`).
 

@@ -10,13 +10,13 @@ status: draft
 ---
 # {{title}}
 
-Applies to an equation of such-and-such type (a link to the note on the type of equation is mandatory) `([[LecNN.pdf#page=N|ЛN, sl. N]])`.
+Applies to an equation of such-and-such type (a link to the note on the type of equation is mandatory) `([[LecNN.pdf#page=N|LN, sl. N]])`.
 
 > [!tip] Algorithm (from the slide)
 > 1. A step from the slide.
 > 2. A step from the slide.
 >
-> `([[LecNN.pdf#page=N|ЛN, sl. N]])`
+> `([[LecNN.pdf#page=N|LN, sl. N]])`
 
 ^algo
 

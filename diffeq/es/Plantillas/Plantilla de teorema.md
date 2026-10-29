@@ -11,12 +11,12 @@ status: draft
 # {{title}}
 
 > [!theorem] Teorema X.Y.Z
-> El enunciado literal de la diapositiva `([[LecNN.pdf#page=N|ЛN, diap. N]])`
+> El enunciado literal de la diapositiva `([[LecNN.pdf#page=N|LN, diap. N]])`
 
 ^thm
 
 > [!proof]- Demostración (pizarras)
-> Pasos de la demostración en el orden de las pizarras; tras cada fragmento, una referencia a su pizarra `([[LecNN.pdf#page=N|ЛN, diap. N]])`. No añadir lo que no está en las pizarras.
+> Pasos de la demostración en el orden de las pizarras; tras cada fragmento, una referencia a su pizarra `([[LecNN.pdf#page=N|LN, diap. N]])`. No añadir lo que no está en las pizarras.
 
 ^proof
 
