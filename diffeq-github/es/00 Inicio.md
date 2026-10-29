@@ -12,6 +12,14 @@ tags:
 
 Una bóveda de Obsidian para el curso de D. E. Apushkinskaya (RUDN), otoño de 2025. Se han procesado **las dos partes del archivo**: lecciones 1–16 (la lección 11 en dos archivos `Lec11a`/`Lec11b`), 275 páginas de PDF. El examen es escrito, 63 preguntas.
 
+> [!TIP]
+> **Idiomas y complementos**
+>
+> - Ediciones: [Русский](<../ru/00 Старт.md>) · [English](<../en/00 Start.md>) · **Español** (esta). La vista de GitHub de toda la bóveda es la carpeta `diffeq-github/` en la raíz del repositorio.
+> - [Glosario](Glosario.md) — los términos en tres idiomas; [Notación y convenciones](<Notación y convenciones.md>) — referencias a diapositivas, marcadores, abreviaturas, las dos vistas.
+> - [Práctica](<Práctica/Práctica — índice.md>) — 114 problemas de práctica con respuestas comprobadas con sympy (añadidos por Claude, no proceden de las clases).
+> - Esta edición es una traducción de la bóveda rusa; cada respuesta de examen conserva el enunciado ruso de la pregunta en `original`.
+
 > [!NOTE]
 > **Qué contiene la bóveda**
 >

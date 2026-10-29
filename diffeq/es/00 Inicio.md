@@ -10,6 +10,12 @@ tags: [diffeq, navegación]
 
 Una bóveda de Obsidian para el curso de D. E. Apushkinskaya (RUDN), otoño de 2025. Se han procesado **las dos partes del archivo**: lecciones 1–16 (la lección 11 en dos archivos `Lec11a`/`Lec11b`), 275 páginas de PDF. El examen es escrito, 63 preguntas.
 
+> [!tip] Idiomas y complementos
+> - Ediciones: [[00 Старт|Русский]] · [[00 Start|English]] · **Español** (esta). La vista de GitHub de toda la bóveda es la carpeta `diffeq-github/` en la raíz del repositorio.
+> - [[Glosario]] — los términos en tres idiomas; [[Notación y convenciones]] — referencias a diapositivas, marcadores, abreviaturas, las dos vistas.
+> - [[Práctica — índice|Práctica]] — 114 problemas de práctica con respuestas comprobadas con sympy (añadidos por Claude, no proceden de las clases).
+> - Esta edición es una traducción de la bóveda rusa; cada respuesta de examen conserva el enunciado ruso de la pregunta en `original`.
+
 > [!info] Qué contiene la bóveda
 > - **Fuentes.** 17 transcripciones página a página `Fuentes/Texto/Lec01-es.md` … `Lec16-es.md`: una sección `## Diapositiva N — … ^sN` por página del PDF, con la incrustación `![[LecNN.pdf#page=N&height=400]]`. Figuras: [[README|README]]; inventario: [[Manifiesto de fuentes|MANIFEST]].
 > - **Conceptos** (117 notas, `Conceptos/`): una noción por nota; definiciones, teoremas, lemas con las demostraciones de las diapositivas, métodos con algoritmos. Cada afirmación tiene una referencia a la diapositiva `([[LecNN.pdf#page=N|LN, diap. N]])`.

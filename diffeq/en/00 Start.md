@@ -10,6 +10,12 @@ tags: [diffeq, navigation]
 
 An Obsidian vault for the course by D. E. Apushkinskaya (RUDN), autumn 2025. **Both parts of the archive** are processed: lectures 1–16 (lecture 11 in two files `Lec11a`/`Lec11b`), 275 PDF pages. The exam is written, 63 questions.
 
+> [!tip] Languages and extras
+> - Editions: [[00 Старт|Русский]] · **English** (this one) · [[00 Inicio|Español]]. The GitHub view of the whole vault is the `diffeq-github/` folder at the root of the repository.
+> - [[Glossary]] — the terms in three languages; [[Notation and conventions]] — slide references, markers, abbreviations, the two views.
+> - [[Practice — contents|Practice]] — 114 practice problems with sympy-checked answers (added by Claude, not from the lectures).
+> - This edition is a translation of the Russian vault; each exam answer keeps the Russian wording of the question as `original`.
+
 > [!info] What the vault contains
 > - **Sources.** 17 page-by-page transcriptions `Sources/Text/Lec01-en.md` … `Lec16-en.md`: one section `## Slide N — … ^sN` per PDF page, with the embed `![[LecNN.pdf#page=N&height=400]]`. Figures — [[README|README]], the inventory — [[Source manifest|MANIFEST]].
 > - **Concepts** (117 notes, `Concepts/`): one notion per note; definitions, theorems, lemmas with the proofs from the slides, methods with algorithms. Every statement has a slide reference `([[LecNN.pdf#page=N|LN, sl. N]])`.

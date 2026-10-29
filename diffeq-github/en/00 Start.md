@@ -12,6 +12,14 @@ tags:
 
 An Obsidian vault for the course by D. E. Apushkinskaya (RUDN), autumn 2025. **Both parts of the archive** are processed: lectures 1–16 (lecture 11 in two files `Lec11a`/`Lec11b`), 275 PDF pages. The exam is written, 63 questions.
 
+> [!TIP]
+> **Languages and extras**
+>
+> - Editions: [Русский](<../ru/00 Старт.md>) · **English** (this one) · [Español](<../es/00 Inicio.md>). The GitHub view of the whole vault is the `diffeq-github/` folder at the root of the repository.
+> - [Glossary](Glossary.md) — the terms in three languages; [Notation and conventions](<Notation and conventions.md>) — slide references, markers, abbreviations, the two views.
+> - [Practice](<Practice/Practice — contents.md>) — 114 practice problems with sympy-checked answers (added by Claude, not from the lectures).
+> - This edition is a translation of the Russian vault; each exam answer keeps the Russian wording of the question as `original`.
+
 > [!NOTE]
 > **What the vault contains**
 >
