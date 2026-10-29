@@ -55,8 +55,8 @@ LANG = {
                banner="> [!NOTE]\n> Versión para GitHub, generada por `scripts/build_views.py` a partir de la bóveda de "
                       "Obsidian [`diffeq/{src}`]({back}). Edite la fuente, no este archivo."),
 }
-KEEP_META = ("title", "id", "type", "lecture", "date", "number", "status", "confidence", "time_to_answer", "tags",
-             "added_by")
+KEEP_META = ("title", "id", "type", "lecture", "date", "number", "original", "status", "confidence", "time_to_answer",
+             "tags", "added_by")
 QUOTE_TYPES = {"definition", "theorem", "lemma", "example", "abstract", "proof"}
 ALERT = {"tip": "TIP", "warning": "WARNING", "gap": "IMPORTANT", "external": "NOTE", "info": "NOTE",
          "note": "NOTE", "summary": "NOTE", "abstract": "NOTE", "question": "NOTE", "caution": "CAUTION"}
