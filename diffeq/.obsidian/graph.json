@@ -1,6 +1,6 @@
 {
   "collapse-filter": false,
-  "search": "-path:Шаблоны",
+  "search": "-path:ru/Шаблоны -path:en/Templates -path:es/Plantillas",
   "showTags": false,
   "showAttachments": false,
   "hideUnresolved": true,
@@ -8,28 +8,35 @@
   "collapse-color-groups": false,
   "colorGroups": [
     {
-      "query": "path:Вопросы",
+      "query": "path:ru/Вопросы OR path:en/Questions OR path:es/Preguntas",
       "color": {
         "a": 1,
         "rgb": 14692657
       }
     },
     {
-      "query": "path:Задачи",
+      "query": "path:ru/Задачи OR path:en/Examples OR path:es/Ejemplos",
       "color": {
         "a": 1,
         "rgb": 15764480
       }
     },
     {
-      "query": "path:Экзамен OR file:\"00 Старт\" OR file:ISSUES",
+      "query": "path:ru/Практикум OR path:en/Practice OR path:es/Práctica",
+      "color": {
+        "a": 1,
+        "rgb": 15227148
+      }
+    },
+    {
+      "query": "path:ru/Экзамен OR path:en/Exam OR path:es/Examen OR file:\"00 Старт\" OR file:\"00 Start\" OR file:\"00 Inicio\"",
       "color": {
         "a": 1,
         "rgb": 10237621
       }
     },
     {
-      "query": "path:Источники",
+      "query": "path:ru/Источники OR path:en/Sources OR path:es/Fuentes OR path:Источники",
       "color": {
         "a": 1,
         "rgb": 8818326
