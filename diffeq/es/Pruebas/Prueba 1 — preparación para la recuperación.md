@@ -177,5 +177,6 @@ Resuelva la ecuación $y=2xy'-y'^2$.
 ## Dónde practicar más
 
 - Las tareas individuales resueltas: [[Tarea 02 — Ecuaciones de variables separables|Tarea 2]], [[Tarea 03 — Ecuaciones homogéneas|Tarea 3]], [[Tarea 04 — Ecuaciones lineales de primer orden|Tarea 4]], [[Tarea 05 — Ecuaciones exactas|Tarea 5]], [[Tarea 06 — Factor integrante|Tarea 6]], [[Tarea 07 — Ecuaciones de Lagrange y Clairaut|Tarea 7]], 10 problemas de cada tipo.
+- El libro de problemas de Filippov con soluciones paso a paso enlazadas con la teoría: [[Filippov — índice]]: ecuaciones de variables separables, homogéneas y lineales, ecuaciones de Bernoulli y de Riccati, ecuaciones exactas, factor integrante.
 - [La sección de práctica de la base de conocimientos del curso](https://github.com/NikiHunter/difur): temas 1–7, con respuestas y soluciones plegadas; las figuras de isoclinas están en el tema 1.
 - Un ensayo cronometrado: resuelva la variante 3 sin mirar, en el tiempo de la prueba, y luego compare con [[Prueba 1 — variante 3]] usando la lista de control de arriba.

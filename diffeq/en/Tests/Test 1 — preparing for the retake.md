@@ -177,5 +177,6 @@ Solve the equation $y=2xy'-y'^2$.
 ## Where to practise more
 
 - The individual assignments with solutions: [[Assignment 02 — Separable equations|Assignment 2]], [[Assignment 03 — Homogeneous equations|Assignment 3]], [[Assignment 04 — First-order linear equations|Assignment 4]], [[Assignment 05 — Exact equations|Assignment 5]], [[Assignment 06 — Integrating factor|Assignment 6]], [[Assignment 07 — Lagrange and Clairaut equations|Assignment 7]], 10 problems for each type.
+- Filippov's problem book with step-by-step solutions linked to the theory: [[Filippov — contents]] — separable, homogeneous and linear equations, Bernoulli and Riccati equations, exact equations, integrating factors.
 - [The practice section of the course knowledge base](https://github.com/NikiHunter/difur): topics 1–7, with answers and folded solutions; the isocline figures are in topic 1.
 - A timed run: solve variant 3 without looking, in the time allowed for the test, then compare with [[Test 1 — variant 3]] using the checklist above.

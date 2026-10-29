@@ -1,12 +1,14 @@
 #!/usr/bin/env python3
-"""Check the solutions of the individual assignments and of test 1 with sympy, in three languages.
+"""Check the solutions of the individual assignments, of test 1 and of the Filippov problems with sympy,
+in three languages.
 
     python3 scripts/check_solutions.py
 
 The answers are written in the notes ``diffeq/{ru,en,es}/…``; the checks behind them are in
-``solutions_checks.py``, one entry per numbered section of a note (``## Вариант N`` /
-``## Variant N`` / ``## Variante N``, ``## Задание N`` / ``## Task N`` / ``## Ejercicio N``,
-``### Пример N.M`` / ``### Example N.M`` / ``### Ejemplo N.M``). The script fails if
+``solutions_checks.py`` (assignments, test 1) and ``filippov_checks.py`` (Filippov's problem book), one
+entry per numbered section of a note (``## Вариант N`` / ``## Variant N`` / ``## Variante N``,
+``## Задание N`` / ``## Task N`` / ``## Ejercicio N``, ``### Пример N.M`` / ``### Example N.M`` /
+``### Ejemplo N.M``, ``## Задача N`` / ``## Problem N`` / ``## Problema N``). The script fails if
 
 * a check does not hold (a check that sympy cannot simplify to zero falls back to a numeric
   evaluation at sample points);
@@ -27,13 +29,17 @@ import sympy as sp
 import yaml
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from solutions_checks import CHECKS  # noqa: E402
+from filippov_checks import CHECKS as FILIPPOV_CHECKS  # noqa: E402
+from solutions_checks import CHECKS as ASSIGNMENT_CHECKS  # noqa: E402
+
+CHECKS = {**ASSIGNMENT_CHECKS, **FILIPPOV_CHECKS}
 
 ROOT = Path(__file__).resolve().parents[1]
 VAULT = ROOT / "diffeq"
-FOLDERS = {"ru": ["ИДЗ", "Контрольные"], "en": ["Assignments", "Tests"], "es": ["Tareas", "Pruebas"]}
-SECTION = re.compile(r"^#{2,3} (?:Вариант|Задание|Пример|Variant|Task|Example|Variante|Ejercicio|Ejemplo) ([\d.]+)[ \t]*$",
-                     re.M)
+FOLDERS = {"ru": ["ИДЗ", "Контрольные", "Филиппов"], "en": ["Assignments", "Tests", "Filippov"],
+           "es": ["Tareas", "Pruebas", "Filippov"]}
+SECTION = re.compile(r"^#{2,3} (?:Вариант|Задание|Пример|Задача|Variant|Task|Example|Problem"
+                     r"|Variante|Ejercicio|Ejemplo|Problema) ([\d.]+)[ \t]*$", re.M)
 MATH = re.compile(r"\$\$.+?\$\$|(?<![\\$])\$(?!\$)[^$\n]+?(?<!\\)\$", re.S)
 CODE = re.compile(r"`[^`\n]*`")
 
@@ -63,7 +69,11 @@ def zero(expr, rng) -> bool:
         for sym in syms:
             lo, hi = rng.get(str(sym), (0.3, 0.9) if sym in CONSTS else (0.2, 0.7))
             vals[sym] = sp.Float(rnd.uniform(lo, hi), 30)
-        if abs(complex(sp.N(expr.subs(vals), 25))) > 1e-12:
+        try:
+            value = complex(sp.N(expr.subs(vals), 25))
+        except TypeError:                               # e.g. an undefined function f(x) left over
+            return False
+        if abs(value) > 1e-12:
             return False
     return True
 
@@ -97,6 +107,24 @@ def check(where: str, kind: str, *args) -> None:
         mu = ev(args[3]) if len(args) > 3 else 1
         assert zero(sp.diff(U, x) - mu * M, rng), f"{where}: U_x != mu*M for U = {args[2]}"
         assert zero(sp.diff(U, y) - mu * N, rng), f"{where}: U_y != mu*N for U = {args[2]}"
+    elif kind == "iso":                                 # residual, Y(x, k) or residual, X(s), Y(s)
+        X, Y = (x, ev(args[1])) if len(args) == 2 else (ev(args[1]), ev(args[2]))
+        assert zero(ev(args[0], x=X, y=Y, y1=k), rng), f"{where}: {args[1:]} is not the isocline y' = k"
+    elif kind == "d2":                                  # residual F(x, y, y1), y''(x, y[, y1])[, curve y(x)]
+        q = sp.Symbol("q")                              # y'' = -(F_x + F_y y') / F_y' along the solutions
+        F, G = ev(args[0], y1=q), ev(args[1], y1=q)
+        D = -(sp.diff(F, x) + sp.diff(F, y) * q) / sp.diff(F, q) - G
+        roots = sp.solve(F, q)
+        if len(roots) == 1:
+            D, G = D.subs(q, roots[0]), G.subs(q, roots[0])
+        assert zero(D, rng), f"{where}: y'' != {args[1]} for {args[0]} = 0"
+        for curve in args[2:]:
+            assert zero(G.subs(y, ev(curve)), rng), f"{where}: y'' = {args[1]} does not vanish on y = {curve}"
+    elif kind == "zero":                                # expression that vanishes identically
+        assert zero(ev(args[0]), rng), f"{where}: {args[0]} != 0"
+    elif kind == "lim":                                 # expression, point, limit[, "+" or "-"]
+        got = sp.limit(ev(args[0]), x, ev(args[1]), *args[3:])
+        assert sp.simplify(got - ev(args[2])) == 0, f"{where}: lim {args[0]} = {got}, not {args[2]}"
     elif kind == "sys":                                 # residuals, {name: solution}[, {name: value at t=0}]
         names = {}
         for name, e in args[1].items():

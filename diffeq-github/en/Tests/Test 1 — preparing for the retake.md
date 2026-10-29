@@ -225,5 +225,6 @@ Solve the equation $`y=2xy'-y'^2`$.
 ## Where to practise more
 
 - The individual assignments with solutions: [Assignment 2](<../Assignments/Assignment 02 — Separable equations.md>), [Assignment 3](<../Assignments/Assignment 03 — Homogeneous equations.md>), [Assignment 4](<../Assignments/Assignment 04 — First-order linear equations.md>), [Assignment 5](<../Assignments/Assignment 05 — Exact equations.md>), [Assignment 6](<../Assignments/Assignment 06 — Integrating factor.md>), [Assignment 7](<../Assignments/Assignment 07 — Lagrange and Clairaut equations.md>), 10 problems for each type.
+- Filippov's problem book with step-by-step solutions linked to the theory: [Filippov — contents](<../Filippov/Filippov — contents.md>) — separable, homogeneous and linear equations, Bernoulli and Riccati equations, exact equations, integrating factors.
 - [The practice section of the course knowledge base](https://github.com/NikiHunter/difur): topics 1–7, with answers and folded solutions; the isocline figures are in topic 1.
 - A timed run: solve variant 3 without looking, in the time allowed for the test, then compare with [Test 1 — variant 3](<Test 1 — variant 3.md>) using the checklist above.

@@ -38,3 +38,5 @@ Rules: every correctly solved task gives 1 point; in tasks 2–15 a check is req
 > Check the problems against the original PDF.
 
 Test 1: [[Test 1 — demo version]], [[Test 1 — variant 3]], [[Test 1 — preparing for the retake]].
+
+Filippov's problem book (129 problems with step-by-step solutions): [[Filippov — contents]].
