@@ -1,0 +1,3 @@
+# Lecture PDFs are course material: never commit them on this branch.
+diffeq/Источники/PDF/
+__pycache__/
