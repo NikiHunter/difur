@@ -19,6 +19,7 @@ A trilingual knowledge base for the ordinary differential equations course by D.
 
 - [КР1 и подготовка к пересдаче](<diffeq-github/ru/Контрольные/КР1 — оглавление.md>) includes the official sample, the supplied variant and three new practice variants with worked solutions.
 - [КР2 и тренировочные варианты](<diffeq-github/ru/Контрольные/КР2 — оглавление.md>) includes the official sample and three practice variants for higher-order equations, boundary-value problems and systems.
+- All 150 individual assignments have worked solutions in [Russian](<diffeq-github/ru/ИДЗ/ИДЗ — оглавление.md>), [English](<diffeq-github/en/Assignments/Assignments — contents.md>) and [Spanish](<diffeq-github/es/Tareas/Tareas — índice.md>).
 
 Run [the assessment answer checks](scripts/check_solutions.py) with Python and SymPy.
 
