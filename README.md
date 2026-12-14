@@ -15,6 +15,10 @@ A trilingual knowledge base for the ordinary differential equations course by D.
 | Notation, markers, abbreviations | [Обозначения](<diffeq-github/ru/Обозначения и соглашения.md>) | [Notation](<diffeq-github/en/Notation and conventions.md>) | [Notación](<diffeq-github/es/Notación y convenciones.md>) |
 | Issues found in the slides | [ISSUES](<diffeq-github/ru/ISSUES.md>) | [Issues register](<diffeq-github/en/Issues register.md>) | [Registro de incidencias](<diffeq-github/es/Registro de incidencias.md>) |
 
+## Handwritten ODE course for 2026–2027
+
+The [Russian course](<diffeq-github/ru/Альтернативный курс/Альтернативный курс ОДУ.md>) follows the supplied handwritten lectures. It includes worked examples, practice with answers and coverage of all [30 oral exam questions](<diffeq-github/ru/Альтернативный курс/Устный экзамен по ОДУ 2026–2027.md>). The [source index](<diffeq-github/ru/Альтернативный курс/Рукописный курс — источники.md>) links 65 photo-checked transcriptions and records uncertain readings.
+
 ## RUDN assessments for 2026–2027
 
 - [КР1 и подготовка к пересдаче](<diffeq-github/ru/Контрольные/КР1 — оглавление.md>) includes the official sample, the supplied variant and three new practice variants with worked solutions.
