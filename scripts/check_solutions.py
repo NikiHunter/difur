@@ -27,7 +27,7 @@ from assessment_checks import CHECKS  # noqa: E402
 ROOT = Path(__file__).resolve().parents[1]
 VAULT = ROOT / "diffeq"
 FOLDERS = {"ru": ["Контрольные"], "en": ["Tests"], "es": ["Pruebas"]}
-RUSSIAN_ONLY = {"kr1-practice"}
+RUSSIAN_ONLY = {"kr1-practice", "kr2-demo", "kr2-practice"}
 SECTION = re.compile(r"^#{2,3} (?:Вариант|Задание|Пример|Задача|Variant|Task|Example|Problem"
                      r"|Variante|Ejercicio|Ejemplo|Problema) ([\d.]+)[ \t]*$", re.M)
 MATH = re.compile(r"\$\$.+?\$\$|(?<![\\$])\$(?!\$)[^$\n]+?(?<!\\)\$", re.S)

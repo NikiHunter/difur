@@ -18,6 +18,7 @@ A trilingual knowledge base for the ordinary differential equations course by D.
 ## RUDN assessments for 2026–2027
 
 - [КР1 и подготовка к пересдаче](<diffeq-github/ru/Контрольные/КР1 — оглавление.md>) includes the official sample, the supplied variant and three new practice variants with worked solutions.
+- [КР2 и тренировочные варианты](<diffeq-github/ru/Контрольные/КР2 — оглавление.md>) includes the official sample and three practice variants for higher-order equations, boundary-value problems and systems.
 
 Run [the assessment answer checks](scripts/check_solutions.py) with Python and SymPy.
 
