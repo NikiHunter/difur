@@ -36,3 +36,5 @@ Rules: every correctly solved task gives 1 point; in tasks 2–15 a check is req
 > - **Assignment 3, variant 1.** The PDF gives $\cos^2\frac xy$. The worked solution gives a quadrature for that reading and also covers the case $\cos^2\frac yx$.
 
 Test 1: [[Test 1 — demo version]], [[Test 1 — variant 3]], [[Test 1 — preparing for the retake]].
+
+The [[Filippov — contents|Filippov collection]] includes 129 problems with step-by-step solutions.

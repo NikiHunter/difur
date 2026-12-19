@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Check the worked assessment solutions with SymPy.
+"""Check the worked assessment and Filippov solutions with SymPy.
 
     python3 scripts/check_solutions.py
 
@@ -24,14 +24,15 @@ import yaml
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from assessment_checks import CHECKS as ASSESSMENT_CHECKS  # noqa: E402
 from assignment_checks import CHECKS as ASSIGNMENT_CHECKS  # noqa: E402
+from filippov_checks import CHECKS as FILIPPOV_CHECKS  # noqa: E402
 
-CHECKS = {**ASSESSMENT_CHECKS, **ASSIGNMENT_CHECKS}
+CHECKS = {**ASSESSMENT_CHECKS, **ASSIGNMENT_CHECKS, **FILIPPOV_CHECKS}
 ROOT = Path(__file__).resolve().parents[1]
 VAULT = ROOT / "diffeq"
 FOLDERS = {
-    "ru": ["Контрольные", "ИДЗ"],
-    "en": ["Tests", "Assignments"],
-    "es": ["Pruebas", "Tareas"],
+    "ru": ["Контрольные", "ИДЗ", "Филиппов"],
+    "en": ["Tests", "Assignments", "Filippov"],
+    "es": ["Pruebas", "Tareas", "Filippov"],
 }
 RUSSIAN_ONLY = {"kr1-practice", "kr2-demo", "kr2-practice"}
 SECTION = re.compile(r"^#{2,3} (?:Вариант|Задание|Пример|Задача|Variant|Task|Example|Problem"

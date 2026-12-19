@@ -11,6 +11,7 @@ A trilingual knowledge base for the ordinary differential equations course by D.
 | Cheat sheet | [Шпаргалка](<diffeq-github/ru/Экзамен/Шпаргалка.md>) | [Cheat sheet](<diffeq-github/en/Exam/Cheat sheet.md>) | [Hoja de fórmulas](<diffeq-github/es/Examen/Hoja de fórmulas.md>) |
 | Glossary (all terms, three languages) | [Глоссарий](<diffeq-github/ru/Глоссарий.md>) | [Glossary](<diffeq-github/en/Glossary.md>) | [Glosario](<diffeq-github/es/Glosario.md>) |
 | Practice: 114 problems | [Практикум](<diffeq-github/ru/Практикум/Практикум — оглавление.md>) | [Practice](<diffeq-github/en/Practice/Practice — contents.md>) | [Práctica](<diffeq-github/es/Práctica/Práctica — índice.md>) |
+| Filippov (129 worked problems) | [Филиппов](<diffeq-github/ru/Филиппов/Филиппов — оглавление.md>) | [Filippov](<diffeq-github/en/Filippov/Filippov — contents.md>) | [Filippov](<diffeq-github/es/Filippov/Filippov — índice.md>) |
 | Slide transcriptions | [MANIFEST](<diffeq-github/ru/Источники/MANIFEST.md>) | [Source manifest](<diffeq-github/en/Sources/Source manifest.md>) | [Manifiesto de fuentes](<diffeq-github/es/Fuentes/Manifiesto de fuentes.md>) |
 | Notation, markers, abbreviations | [Обозначения](<diffeq-github/ru/Обозначения и соглашения.md>) | [Notation](<diffeq-github/en/Notation and conventions.md>) | [Notación](<diffeq-github/es/Notación y convenciones.md>) |
 | Issues found in the slides | [ISSUES](<diffeq-github/ru/ISSUES.md>) | [Issues register](<diffeq-github/en/Issues register.md>) | [Registro de incidencias](<diffeq-github/es/Registro de incidencias.md>) |
@@ -25,7 +26,7 @@ The [Russian course](<diffeq-github/ru/Альтернативный курс/А�
 - [КР2 и тренировочные варианты](<diffeq-github/ru/Контрольные/КР2 — оглавление.md>) includes the official sample and three practice variants for higher-order equations, boundary-value problems and systems.
 - All 150 individual assignments have worked solutions in [Russian](<diffeq-github/ru/ИДЗ/ИДЗ — оглавление.md>), [English](<diffeq-github/en/Assignments/Assignments — contents.md>) and [Spanish](<diffeq-github/es/Tareas/Tareas — índice.md>).
 
-Run [the assessment answer checks](scripts/check_solutions.py) with Python and SymPy.
+Run the assessment and Filippov solution checks with Python and SymPy. [Check script](scripts/check_solutions.py)
 
 ## Two views: Obsidian and GitHub
 

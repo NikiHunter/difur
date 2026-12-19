@@ -10,7 +10,7 @@ status: checked-with-sympy
 Idiomas: [[КР1 — демоверсия|RU]] · [[Test 1 — demo version|EN]] · **ES**
 
 > [!info] Soluciones de Claude — no proceden de las clases
-> La versión de demostración de la prueba 1 «Ecuaciones diferenciales de primer orden»: 5 ejercicios de 4 puntos cada uno. Cada respuesta está comprobada con sympy sustituyéndola en la ecuación (`python3 scripts/check_solutions.py`). Las figuras se dibujan con [`scripts/build_figures.py`](https://github.com/NikiHunter/difur/blob/tasks/scripts/build_figures.py): los trazos grises son el campo de direcciones, las líneas de color son las isoclinas $f(x,y)=k$ (azules $k<0$, grises $k=0$, rojas $k>0$), las negras son las curvas integrales halladas, y una línea discontinua es una isoclina o una recta que es a la vez curva integral.
+> La versión de demostración de la prueba 1 «Ecuaciones diferenciales de primer orden»: 5 ejercicios de 4 puntos cada uno. Cada respuesta está comprobada con sympy sustituyéndola en la ecuación (`python3 scripts/check_solutions.py`). Las figuras se dibujan con [`scripts/build_figures.py`](../../../scripts/build_figures.py): los trazos grises son el campo de direcciones, las líneas de color son las isoclinas $f(x,y)=k$ (azules $k<0$, grises $k=0$, rojas $k>0$), las negras son las curvas integrales halladas, y una línea discontinua es una isoclina o una recta que es a la vez curva integral.
 
 Cada ejercicio vale hasta 4 puntos. Se asignan 0 por una solución incorrecta o ausente, 1 por indicar solo la idea, 2 por un avance parcial, 3 por errores menores o falta de comprobación y 4 por una solución correcta y comprobada. Fuente: criterios de la RUDN, semestre 3, 2026–2027, p. 12.
 

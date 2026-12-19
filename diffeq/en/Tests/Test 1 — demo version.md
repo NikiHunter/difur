@@ -10,7 +10,7 @@ status: checked-with-sympy
 Languages: [[КР1 — демоверсия|RU]] · **EN** · [[Prueba 1 — versión de demostración|ES]]
 
 > [!info] Solutions by Claude — not from the lectures
-> The demo version of test 1 "First-order differential equations": 5 tasks, 4 points each. Every answer is checked with sympy by substituting it into the equation (`python3 scripts/check_solutions.py`). The figures are drawn by [`scripts/build_figures.py`](https://github.com/NikiHunter/difur/blob/tasks/scripts/build_figures.py): grey strokes are the direction field, coloured lines are the isoclines $f(x,y)=k$ (blue $k<0$, grey $k=0$, red $k>0$), black lines are the integral curves found, and a dashed line is an isocline or a line that is itself an integral curve.
+> The demo version of test 1 "First-order differential equations": 5 tasks, 4 points each. Every answer is checked with sympy by substituting it into the equation (`python3 scripts/check_solutions.py`). The figures are drawn by [`scripts/build_figures.py`](../../../scripts/build_figures.py): grey strokes are the direction field, coloured lines are the isoclines $f(x,y)=k$ (blue $k<0$, grey $k=0$, red $k>0$), black lines are the integral curves found, and a dashed line is an isocline or a line that is itself an integral curve.
 
 Each task is worth up to 4 points. 0 for an incorrect or missing solution, 1 for the idea alone, 2 for partial progress, 3 for minor mistakes or a missing check, and 4 for a correct, verified solution. Source is the RUDN assessment rubric, semester 3, 2026–2027, p. 12.
 

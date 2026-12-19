@@ -224,5 +224,6 @@ Solve the equation $`y=2xy'-y'^2`$.
 
 ## Where to practise more
 
+- [Individual assignments](<../Assignments/Assignments — contents.md>) and [Filippov's problems](<../Filippov/Filippov — contents.md>) with step-by-step solutions and links to the theory.
 - [The practice section of the course knowledge base](https://github.com/NikiHunter/difur): topics 1–7, with answers and folded solutions; the isocline figures are in topic 1.
 - A timed run: solve variant 3 without looking, in the time allowed for the test, then compare with [Test 1 — variant 3](<Test 1 — variant 3.md>) using the checklist above.

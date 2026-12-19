@@ -36,3 +36,5 @@ Reglas: cada tarea bien resuelta vale 1 punto; en las tareas 2–15 la comprobac
 > - **Tarea 3, variante 1.** El PDF contiene $\cos^2\frac xy$. La solución da una cuadratura para esa lectura y también estudia el caso $\cos^2\frac yx$.
 
 Prueba 1: [[Prueba 1 — versión de demostración]], [[Prueba 1 — variante 3]], [[Prueba 1 — preparación para la recuperación]].
+
+El [[Filippov — índice|libro de problemas de Filippov]] incluye 129 problemas con soluciones paso a paso.

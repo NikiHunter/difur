@@ -224,5 +224,6 @@ Resuelva la ecuación $`y=2xy'-y'^2`$.
 
 ## Dónde practicar más
 
+- [Tareas individuales](<../Tareas/Tareas — índice.md>) y [problemas de Filippov](<../Filippov/Filippov — índice.md>) con soluciones paso a paso y enlaces a la teoría.
 - [La sección de práctica de la base de conocimientos del curso](https://github.com/NikiHunter/difur): temas 1–7, con respuestas y soluciones plegadas; las figuras de isoclinas están en el tema 1.
 - Un ensayo cronometrado: resuelva la variante 3 sin mirar, en el tiempo de la prueba, y luego compare con [Prueba 1 — variante 3](<Prueba 1 — variante 3.md>) usando la lista de control de arriba.
