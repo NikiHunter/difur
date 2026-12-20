@@ -2,3 +2,5 @@
 diffeq/Источники/PDF/
 __pycache__/
 /*.txt
+.git/
+.obsidian/
