@@ -34,7 +34,7 @@ FOLDERS = {
     "en": ["Tests", "Assignments", "Filippov"],
     "es": ["Pruebas", "Tareas", "Filippov"],
 }
-RUSSIAN_ONLY = {"kr1-practice", "kr2-demo", "kr2-practice"}
+RUSSIAN_ONLY = {"kr1-practice", "kr2-demo", "kr2-practice", "kr2-guide"}
 SECTION = re.compile(r"^#{2,3} (?:Вариант|Задание|Пример|Задача|Variant|Task|Example|Problem"
                      r"|Variante|Ejercicio|Ejemplo|Problema) ([\d.]+)[ \t]*$", re.M)
 MATH = re.compile(r"\$\$.+?\$\$|(?<![\\$])\$(?!\$)[^$\n]+?(?<!\\)\$", re.S)
